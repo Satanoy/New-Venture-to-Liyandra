@@ -1,0 +1,35 @@
+<ModOps>
+  <ModOp Type="add" Path="/DummyRoot/Groups">
+    <i>
+      <hasValue>1</hasValue>
+      <Name>1416000652_0</Name>
+      <Groups />
+      <Dummies>
+        <i>
+          <hasValue>1</hasValue>
+          <Name>1416000652_0</Name>
+          <Position>
+            <x>-17.758</x>
+            <y>-0.127732</y>
+            <z>-5.367</z>
+          </Position>
+          <Orientation>
+            <w>0.590498</w>
+            <x>0.000000</x>
+            <y>-0.807039</y>
+            <z>0.000000</z>
+          </Orientation>
+          <Extents>
+            <x>0.100000</x>
+            <y>0.100000</y>
+            <z>0.100000</z>
+          </Extents>
+          <RotationY>1.878241</RotationY>
+          <Id>$auto</Id>
+          <HeightAdaptationMode>1</HeightAdaptationMode>
+        </i>
+      </Dummies>
+      <Id>$auto</Id>
+    </i>
+  </ModOp>
+</ModOps>
