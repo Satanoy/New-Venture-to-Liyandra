@@ -1,0 +1,45 @@
+{
+  "Anno": 7,
+  "Version": "0.1.0",
+  "ModID": "venture_to_liyandra_map",
+  "Category": {
+    "Chinese": "Map",
+    "English": "Map",
+    "French": "Map",
+    "German": "Map",
+    "Italian": "Map",
+    "Japanese": "Map",
+    "Korean": "Map",
+    "Polish": "Map",
+    "Russian": "Map",
+    "Spanish": "Map",
+    "Taiwanese": "Map"
+  },
+  "ModName": {
+    "Chinese": "Venture to Liyandra - Map",
+    "English": "Venture to Liyandra - Map",
+    "French": "Venture to Liyandra - Map",
+    "German": "Venture to Liyandra - Map",
+    "Italian": "Venture to Liyandra - Map",
+    "Japanese": "Venture to Liyandra - Map",
+    "Korean": "Venture to Liyandra - Map",
+    "Polish": "Venture to Liyandra - Map",
+    "Russian": "Venture to Liyandra - Map",
+    "Spanish": "Venture to Liyandra - Map",
+    "Taiwanese": "Venture to Liyandra - Map"
+  },
+  "Description": {
+    "Chinese": "The Liyandra map template and session: a 3200x3200 New World map.",
+    "English": "The Liyandra map template and session: a 3200x3200 New World map.",
+    "French": "The Liyandra map template and session: a 3200x3200 New World map.",
+    "German": "The Liyandra map template and session: a 3200x3200 New World map.",
+    "Italian": "The Liyandra map template and session: a 3200x3200 New World map.",
+    "Japanese": "The Liyandra map template and session: a 3200x3200 New World map.",
+    "Korean": "The Liyandra map template and session: a 3200x3200 New World map.",
+    "Polish": "The Liyandra map template and session: a 3200x3200 New World map.",
+    "Russian": "The Liyandra map template and session: a 3200x3200 New World map.",
+    "Spanish": "The Liyandra map template and session: a 3200x3200 New World map.",
+    "Taiwanese": "The Liyandra map template and session: a 3200x3200 New World map."
+  },
+  "CreatorName": "Vaeloridas"
+}
