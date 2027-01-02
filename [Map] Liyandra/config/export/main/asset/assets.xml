@@ -1,0 +1,2830 @@
+<!-- GUID RANGE
+1416000652 - 1416000657 (assigned by Satanoy 2026-12-24)
+
+1416000652 - Session Liyandra (copied from Zinjira session 2001203300)
+1416000653 - Map Template Liyandra
+1416000654 - Session switch text ("Enter Liyandra")
+1416000655 - Icon: session background (Trading placeholder)
+1416000656 - Icon: session icon (placeholder)
+1416000657 - Icon: world map card background (placeholder)
+1416000658 - Region Liyandra (copied from Region Zinjira 2001203301)
+1416000659 - Region name text (LineID of the region card)
+1416000660 - Small Trading Post Liyandra (copied from Zinjira post 2001203302, vanilla 101290)
+1416000661 - Medium Trading Post Liyandra (copied from Zinjira post 2001203303, vanilla 101291)
+1416000662 - Large Trading Post Liyandra (copied from Zinjira post 2001203304, vanilla 101292)
+1416000663 - Small Imperial Trading Post Liyandra (copied from Zinjira post 2001203305, vanilla 101293)
+1416000664 - Medium Imperial Trading Post Liyandra (copied from Zinjira post 2001203306, vanilla 101294)
+1416000665 - Large Imperial Trading Post Liyandra (copied from Zinjira post 2001203307, vanilla 101295)
+1416000678 - 1416000707 - Liyandra city name texts (30 names, one per CityNames entry)
+
+Vanilla GUIDs used as anchors or references only:
+180025       SouthAmerica_Session, insertion sibling
+110933       MapTemplate, insertion anchor
+501683       Icon, insertion anchor (trading background)
+501342       Icon, insertion anchor (session icon)
+500875       Icon, insertion anchor (world map card)
+23427        Text, insertion anchor (session switch text)
+180036       PresentationWorldMap  (/Values/WorldMap/ReleaseSessions)
+501680       SessionScene           (/Values/SessionScene/SessionList)
+500927       SideNotificationsArchive (/Values/SideNotificationsArchive/CoopSessionIcons)
+2001271      GlobalGUIBalancing     (/Values/GUIConfig/KeyBindings)
+9470         GameSetup, insertion anchor for the creative map list
+101290       Small Trading Post, insertion sibling for the Liyandra post 1416000660
+101291       Medium Trading Post, insertion sibling for the Liyandra post 1416000661
+101292       Large Trading Post, insertion sibling for the Liyandra post 1416000662
+101293       Small Imperial Trading Post, insertion sibling for the Liyandra post 1416000663
+101294       Medium Imperial Trading Post, insertion sibling for the Liyandra post 1416000664
+101295       Large Imperial Trading Post, insertion sibling for the Liyandra post 1416000665
+5000001      Region South America (vanilla New World region)
+No vanilla asset is placed into any menu or progression list. -->
+
+<ModOps>
+    <!-- Add Session Liyandra - START -->
+    <ModOp Type="addNextSibling" GUID="180025">
+        <Asset>
+            <Template>SessionSouthAmerica</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000652</GUID>
+                    <Name>Liyandra</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/icon_session_liyandra.png</IconFilename>
+                </Standard>
+                <Session>
+                    <Region>1416000658</Region>
+                    <MapTemplate>1416000653</MapTemplate>
+                    <CameraLoopSequence1>11</CameraLoopSequence1>
+                    <CameraLoopSequence2>10</CameraLoopSequence2>
+                    <AllowAdvancedCameraSettings>1</AllowAdvancedCameraSettings>
+                    <TransferData>
+                        <!-- ############################## -->
+                        <Item>
+                            <!--Europe_Session-->
+                            <Session>180023</Session>
+                            <Duration>240000</Duration>
+                            <Direction>NorthWest</Direction>
+                        </Item>
+                        <Item>
+                            <!--EuropeNorth_Expedition01-->
+                            <Session>800385</Session>
+                            <Duration>270000</Duration>
+                        </Item>
+                        <Item>
+                            <!--EuropeSouth_Expedition01-->
+                            <Session>800432</Session>
+                            <Duration>180000</Duration>
+                        </Item>
+                        <Item>
+                            <!--EuropeCentral_Expedition01-->
+                            <Session>800433</Session>
+                            <Duration>240000</Duration>
+                        </Item>
+                        <!-- ############################## -->
+                        <Item>
+                            <!--SunkenTreasures_Unlock-->
+                            <Session>803421</Session>
+                            <Duration>150000</Duration>
+                            <Direction>NorthWest</Direction>
+                        </Item>
+                        <Item>
+                            <!--SunkenTreasures_Session-->
+                            <Session>110934</Session>
+                            <Duration>150000</Duration>
+                            <Direction>NorthWest</Direction>
+                        </Item>
+                        <!-- ############################## -->
+                        <Item>
+                            <!--SouthAmerica_Unlock-->
+                            <Session>800390</Session>
+                            <Duration>300000</Duration>
+                            <Direction>NorthWest</Direction>
+                        </Item>
+                        <Item>
+                            <!-- SouthAmerica_Session -->
+                            <Session>180025</Session>
+                            <Duration>300000</Duration>
+                            <Direction>NorthWest</Direction>
+                        </Item>
+                        <Item>
+                            <!-- SouthAmerica_Expedition01 -->
+                            <Session>800386</Session>
+                            <Duration>330000</Duration>
+                        </Item>
+                        <Item>
+                            <!-- SouthAmerica_Expedition02 -->
+                            <Session>800387</Session>
+                            <Duration>330000</Duration>
+                        </Item>
+                        <Item>
+                            <!-- Campaign_Chapter03 -->
+                            <Session>801999</Session>
+                            <Duration>300000</Duration>
+                            <Direction>NorthWest</Direction>
+                        </Item>
+                        <!-- ############################## -->
+                        <Item>
+                            <!-- Arctic_Unlock -->
+                            <Session>803422</Session>
+                            <Duration>540000</Duration>
+                            <Direction>NorthWest</Direction>
+                        </Item>
+                        <Item>
+                            <!-- Arctic_Session -->
+                            <Session>180045</Session>
+                            <Duration>540000</Duration>
+                        </Item>
+                        <Item>
+                            <!-- Arctic_Expedtion01 -->
+                            <Session>800384</Session>
+                            <Duration>540000</Duration>
+                        </Item>
+                        <!-- ############################## -->
+                        <Item>
+                            <!-- Enbesa Unlock -->
+                            <Session>803423</Session>
+                            <Duration>300000</Duration>
+                            <Direction>SouthEast</Direction>
+                        </Item>
+                        <Item>
+                            <!-- Enbesa_Session -->
+                            <Session>112132</Session>
+                            <Duration>300000</Duration>
+                            <Direction>SouthEast</Direction>
+                        </Item>
+                        <!-- ############################## -->
+                        <Item>
+                            <!-- Paloma Expedition Unlock -->
+                            <Session>103943</Session>
+                            <Duration>360000</Duration>
+                            <Direction>NorthWest</Direction>
+                        </Item>
+                        <!-- ############################## -->
+                    </TransferData>
+                    <SpawnStartShipAndKontor>0</SpawnStartShipAndKontor>
+                    <SecondPartiesMaySettleHere>0</SecondPartiesMaySettleHere>
+                    <WorldMapCardBackground>1416000657</WorldMapCardBackground>
+                    <WorldMapAsset>data/graphics/ui/3d_objects/world_map/clickable_south_america_01.cfg</WorldMapAsset>
+                    <MapTemplateForMultiplayer>1416000653</MapTemplateForMultiplayer>
+                </Session>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Liyandra</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+                <Locked>
+                    <DefaultLockedState>1</DefaultLockedState>
+                </Locked>
+                <WorldMapSound />
+            </Values>
+        </Asset>
+    </ModOp>
+    <!-- Add Session Liyandra - END -->
+
+    <!-- Creative mode loads Liyandra from the start (pattern copied from Zinjira).
+         The game starts in the LAST map of this list, so insert before the Old World. -->
+    <ModOp Type="addPrevSibling" GUID="9470" Condition="!~/Values/GameSetup/Maps/Item[Asset='1416000652']" Path="/Values/GameSetup/Maps/Item[Asset='180023']">
+        <Item>
+            <Asset>1416000652</Asset>
+        </Item>
+    </ModOp>
+
+    <!-- Icon for session (Coop session icons) -->
+    <ModOp Type="add" GUID="500927" Condition="!~/Values/SideNotificationsArchive/CoopSessionIcons/Item[Session='1416000652']" Path="/Values/SideNotificationsArchive/CoopSessionIcons">
+        <Item>
+            <Session>1416000652</Session>
+            <Icon>data/ui/2kimages/main/icons/icon_session_southamerica.png</Icon>
+        </Item>
+    </ModOp>
+
+    <!-- Add new background for session (Trading placeholder) -->
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='501683']">
+        <Asset>
+            <Template>Icon</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000655</GUID>
+                    <Name>Liyandra Background</Name>
+                    <IconFilename>data/ui/2kimages/main/assets/session_btn/session_btn_liyandra.png</IconFilename>
+                </Standard>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Add new icon for session (Trading placeholder) -->
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='501342']">
+        <Asset>
+            <Template>Icon</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000656</GUID>
+                    <Name>Liyandra Icon</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/icon_session_liyandra.png</IconFilename>
+                </Standard>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Add new background for session (World Map card placeholder) -->
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='500875']">
+        <Asset>
+            <Template>Icon</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000657</GUID>
+                    <Name>Liyandra Card Background</Name>
+                    <IconFilename>data/ui/2kimages/main/assets/worldcard_bg/bg_worldcard_liyandra.png</IconFilename>
+                </Standard>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Add MapIcon/Background to session -->
+    <ModOp Type="add" GUID="501680" Condition="!~/Values/SessionScene/SessionList/Item[Session='1416000652']" Path="/Values/SessionScene/SessionList">
+        <Item>
+            <Session>1416000652</Session>
+            <Icon>1416000656</Icon>
+            <Text>1416000652</Text>
+            <Background>1416000655</Background>
+        </Item>
+    </ModOp>
+
+    <!-- Add session to world map -->
+    <ModOp Type="add" GUID="180036" Condition="!~/Values/WorldMap/ReleaseSessions/Item[Session='1416000652']" Path="/Values/WorldMap/ReleaseSessions">
+        <Item>
+            <Session>1416000652</Session>
+        </Item>
+    </ModOp>
+
+    <!-- Add custom map -->
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='110933']">
+        <Asset>
+            <Template>MapTemplate</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000653</GUID>
+                    <Name>Liyandra</Name>
+                </Standard>
+                <MapTemplate>
+                    <IslandSize>Small;Medium;Large</IslandSize>
+                    <TemplateFilename>data/sessions/maps/liyandra/liyandra.a7t</TemplateFilename>
+                    <TemplateSize>Large</TemplateSize>
+                    <TemplateRegion>Mod1</TemplateRegion>
+                </MapTemplate>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Add Keybinding -->
+    <ModOp Type="add" GUID="2001271" Condition="!~/Values/GUIConfig/KeyBindings/Item[Identifier='1416000652']" Path="/Values/GUIConfig/KeyBindings">
+        <Item>
+            <KeyTypes>Keypad 7</KeyTypes>
+            <Command>TextSources.TextSourceRoots.Interface.JumpToSession(1416000652)</Command>
+            <Text>1416000654</Text>
+            <Active>Session;WorldMap</Active>
+            <Identifier>1416000652</Identifier>
+            <AvailableOnPlatforms>PC;Xbox;PS;Stadia</AvailableOnPlatforms>
+        </Item>
+    </ModOp>
+
+    <!-- Text references -->
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000654</GUID>
+                    <Name>Session Switch - Liyandra</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Enter "Liyandra"</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Liyandra city name texts, 1416000678 to 1416000707 (30 names), one per CityNames entry. -->
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000678</GUID>
+                    <Name>Liyandra City Name - Blackthorne Landing</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Blackthorne Landing</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000679</GUID>
+                    <Name>Liyandra City Name - Alistair's Hope</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Alistair's Hope</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000680</GUID>
+                    <Name>Liyandra City Name - Crown's Reach</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Crown's Reach</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000681</GUID>
+                    <Name>Liyandra City Name - First Anchor</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>First Anchor</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000682</GUID>
+                    <Name>Liyandra City Name - Venture Bay</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Venture Bay</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000683</GUID>
+                    <Name>Liyandra City Name - Lanternwick</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Lanternwick</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000684</GUID>
+                    <Name>Liyandra City Name - Hearthmoor</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Hearthmoor</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000685</GUID>
+                    <Name>Liyandra City Name - Quiet Haven</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Quiet Haven</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000686</GUID>
+                    <Name>Liyandra City Name - Candlebrook</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Candlebrook</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000687</GUID>
+                    <Name>Liyandra City Name - Bellhollow</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Bellhollow</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000688</GUID>
+                    <Name>Liyandra City Name - Marutham</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Marutham</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000689</GUID>
+                    <Name>Liyandra City Name - Mullai</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Mullai</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000690</GUID>
+                    <Name>Liyandra City Name - Thendral</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Thendral</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000691</GUID>
+                    <Name>Liyandra City Name - Aruviyur</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Aruviyur</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000692</GUID>
+                    <Name>Liyandra City Name - Solaivanam</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Solaivanam</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000693</GUID>
+                    <Name>Liyandra City Name - Sirpiyur</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Sirpiyur</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000694</GUID>
+                    <Name>Liyandra City Name - Deepamedu</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Deepamedu</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000695</GUID>
+                    <Name>Liyandra City Name - Pavalathurai</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Pavalathurai</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000696</GUID>
+                    <Name>Liyandra City Name - Palingumedu</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Palingumedu</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000697</GUID>
+                    <Name>Liyandra City Name - Kilinjal</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Kilinjal</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000698</GUID>
+                    <Name>Liyandra City Name - Meridian Isle</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Meridian Isle</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000699</GUID>
+                    <Name>Liyandra City Name - Starglass</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Starglass</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000700</GUID>
+                    <Name>Liyandra City Name - Halcyon Point</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Halcyon Point</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000701</GUID>
+                    <Name>Liyandra City Name - Inkwell</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Inkwell</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000702</GUID>
+                    <Name>Liyandra City Name - Arivagam</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Arivagam</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000703</GUID>
+                    <Name>Liyandra City Name - Charterhall</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Charterhall</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000704</GUID>
+                    <Name>Liyandra City Name - Queen's Seal</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Queen's Seal</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000705</GUID>
+                    <Name>Liyandra City Name - Regent's Rest</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Regent's Rest</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000706</GUID>
+                    <Name>Liyandra City Name - Concordia</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Concordia</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+    <ModOp Type="add" Path="//Assets[Asset/Values/Standard/GUID='23427']">
+        <Asset>
+            <Template>Text</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000707</GUID>
+                    <Name>Liyandra City Name - Highcourt</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Highcourt</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                </Text>
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Liyandra Trading Post clones.
+
+         The three main trading posts are copies of the Zinjira posts
+         (2001203302, 2001203303, 2001203304), which are complete copies of the
+         vanilla Small Trading Post (101290), Medium Trading Post (101291) and
+         Large Trading Post (101292). Changed against the Zinjira copies: GUID,
+         Name (_liyandra suffix), AssociatedRegions Mod1, NextGUID chain
+         (1416000660 > 1416000661 > 1416000662) and the KontorUpgrades Main/Imperial
+         pairs (1416000660/1416000663, 1416000661/1416000664, 1416000662/1416000665;
+         the imperial posts are a later packet). Cost and UpgradeCost are the vanilla
+         values of 101290-101292; Zinjira had replaced them with its own goods. The
+         Zinjira Distribution block (its workforces) is removed. Region Liyandra
+         (1416000658) points DistributionCenter at 1416000660. -->
+    <ModOp Type="addNextSibling" GUID="101290">
+        <Asset>
+            <BaseAssetGUID>1010517</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1416000660</GUID>
+                    <Name>kontor_main_colony01_01_liyandra</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English />
+                    </LocaText>
+                    <LineID>8508</LineID>
+                </Text>
+                <Blocking>
+                    <GroundDecalAsset>102460</GroundDecalAsset>
+                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                </Blocking>
+                <Building>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
+                </Building>
+                <Cost />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                </Selection>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <Filename>data/graphics/buildings/special/kontor_colony01_01/kontor_colony01_01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <OverrideDefaultIcon>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc15/icon_kontor_newworld.png</OverrideDefaultIcon>
+                    </Skins>
+                </Object>
+                <Constructable />
+                <Mesh />
+                <SoundEmitter />
+                <Locked />
+                <Infolayer />
+                <FeedbackController />
+                <Warehouse />
+                <LogisticNode />
+                <DistributionCenter>
+                    <KontorUpgrades>
+                        <Main>
+                            <Asset>1416000660</Asset>
+                        </Main>
+                        <Imperial>
+                            <Asset>1416000663</Asset>
+                        </Imperial>
+                    </KontorUpgrades>
+                </DistributionCenter>
+                <MinimapToken />
+                <AmbientMoodProvider />
+                <LoadingPier />
+                <StorageBase />
+                <Attackable />
+                <Upgradable>
+                    <NextGUID>1416000661</NextGUID>
+                </Upgradable>
+                <Maintenance />
+                <Pausable />
+                <UpgradeList />
+                <Culture />
+                <QuestObject />
+                <Attacker>
+                    <Turrets>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <TurretCfg>data/graphics/buildings/special/harbor_05_colony01/harbor_05_colony01_turret.cfg</TurretCfg>
+                        </Item>
+                    </Turrets>
+                </Attacker>
+                <CommandQueue />
+                <BuildingUnique />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="101291">
+        <Asset>
+            <BaseAssetGUID>100510</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1416000661</GUID>
+                    <Name>kontor_main_colony01_02_liyandra</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English />
+                    </LocaText>
+                    <LineID>8509</LineID>
+                </Text>
+                <Blocking>
+                    <GroundDecalAsset>102460</GroundDecalAsset>
+                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                </Blocking>
+                <Building>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
+                </Building>
+                <Cost />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                </Selection>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <Filename>data/graphics/buildings/special/kontor_colony01_02/kontor_colony01_02.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <OverrideDefaultIcon>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc15/icon_kontor_newworld.png</OverrideDefaultIcon>
+                    </Skins>
+                </Object>
+                <Constructable />
+                <Mesh />
+                <SoundEmitter />
+                <Locked />
+                <Infolayer />
+                <FeedbackController />
+                <Warehouse />
+                <LogisticNode />
+                <DistributionCenter>
+                    <KontorUpgrades>
+                        <Main>
+                            <Asset>1416000661</Asset>
+                        </Main>
+                        <Imperial>
+                            <Asset>1416000664</Asset>
+                        </Imperial>
+                    </KontorUpgrades>
+                </DistributionCenter>
+                <MinimapToken />
+                <AmbientMoodProvider />
+                <LoadingPier />
+                <StorageBase />
+                <Attackable />
+                <Upgradable>
+                    <NextGUID>1416000662</NextGUID>
+                </Upgradable>
+                <Maintenance />
+                <Pausable />
+                <UpgradeList />
+                <Culture />
+                <QuestObject />
+                <Attacker>
+                    <Turrets>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <TurretCfg>data/graphics/buildings/special/harbor_05_colony01/harbor_05_colony01_turret.cfg</TurretCfg>
+                        </Item>
+                    </Turrets>
+                </Attacker>
+                <CommandQueue />
+                <BuildingUnique />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="101292">
+        <Asset>
+            <BaseAssetGUID>100511</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1416000662</GUID>
+                    <Name>kontor_main_colony01_03_liyandra</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English />
+                    </LocaText>
+                    <LineID>8510</LineID>
+                </Text>
+                <Blocking>
+                    <GroundDecalAsset>102460</GroundDecalAsset>
+                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                </Blocking>
+                <Building>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
+                </Building>
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>1</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>1</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>2</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>2</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>3</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>3</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>4</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>4</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <Amount>0</Amount>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>5</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>5</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                </Selection>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <Filename>data/graphics/buildings/special/kontor_colony01_03/kontor_colony01_03.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <OverrideDefaultIcon>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc15/icon_kontor_newworld.png</OverrideDefaultIcon>
+                    </Skins>
+                </Object>
+                <Constructable />
+                <Mesh />
+                <SoundEmitter />
+                <Locked />
+                <Infolayer />
+                <FeedbackController />
+                <Warehouse />
+                <LogisticNode />
+                <DistributionCenter>
+                    <KontorUpgrades>
+                        <Main>
+                            <Asset>1416000662</Asset>
+                        </Main>
+                        <Imperial>
+                            <Asset>1416000665</Asset>
+                        </Imperial>
+                    </KontorUpgrades>
+                </DistributionCenter>
+                <MinimapToken />
+                <AmbientMoodProvider />
+                <LoadingPier />
+                <StorageBase />
+                <Attackable />
+                <Upgradable>
+                    <NextGUID>0</NextGUID>
+                    <UpgradeCost />
+                </Upgradable>
+                <Maintenance />
+                <Pausable />
+                <UpgradeList />
+                <Culture />
+                <QuestObject />
+                <Attacker>
+                    <Turrets>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <TurretCfg>data/graphics/buildings/special/harbor_05_colony01/harbor_05_colony01_turret.cfg</TurretCfg>
+                        </Item>
+                    </Turrets>
+                </Attacker>
+                <CommandQueue />
+                <BuildingUnique />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Liyandra Imperial Trading Post clones.
+
+         The three imperial trading posts are copies of the Zinjira posts
+         (2001203305, 2001203306, 2001203307), which are complete copies of the
+         vanilla Small Imperial Trading Post (101293), Medium Imperial Trading Post
+         (101294) and Large Imperial Trading Post (101295). Changed against the
+         Zinjira copies: GUID, Name (_liyandra suffix), AssociatedRegions Mod1,
+         NextGUID chain (1416000663 > 1416000664 > 1416000665) and the
+         KontorUpgrades Main/Imperial pairs (1416000660/1416000663,
+         1416000661/1416000664, 1416000662/1416000665). Cost and UpgradeCost are
+         the vanilla values of 101293-101295; Zinjira had replaced them with its
+         own goods. The Zinjira Distribution block (its workforces) is removed. -->
+    <ModOp Type="addNextSibling" GUID="101293">
+        <Asset>
+            <BaseAssetGUID>1010540</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1416000663</GUID>
+                    <Name>kontor_imperial_colony01_01_liyandra</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English />
+                    </LocaText>
+                    <LineID>8511</LineID>
+                </Text>
+                <Blocking>
+                    <GroundDecalAsset>102460</GroundDecalAsset>
+                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                </Blocking>
+                <Building>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
+                </Building>
+                <Cost />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                </Selection>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <Filename>data/graphics/buildings/special/kontor_colony01_01/kontor_colony01_01.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <OverrideDefaultIcon>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc15/icon_kontor_newworld.png</OverrideDefaultIcon>
+                    </Skins>
+                </Object>
+                <Constructable />
+                <Mesh />
+                <SoundEmitter />
+                <Locked />
+                <Infolayer />
+                <FeedbackController />
+                <Warehouse />
+                <LogisticNode />
+                <DistributionCenter>
+                    <KontorUpgrades>
+                        <Main>
+                            <Asset>1416000660</Asset>
+                        </Main>
+                        <Imperial>
+                            <Asset>1416000663</Asset>
+                        </Imperial>
+                    </KontorUpgrades>
+                </DistributionCenter>
+                <MinimapToken />
+                <AmbientMoodProvider />
+                <LoadingPier />
+                <StorageBase />
+                <Attackable />
+                <Upgradable>
+                    <NextGUID>1416000664</NextGUID>
+                </Upgradable>
+                <Maintenance />
+                <Pausable />
+                <UpgradeList />
+                <Culture />
+                <QuestObject />
+                <Attacker>
+                    <Turrets>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <TurretCfg>data/graphics/buildings/special/harbor_05_colony01/harbor_05_colony01_turret.cfg</TurretCfg>
+                        </Item>
+                    </Turrets>
+                </Attacker>
+                <CommandQueue />
+                <BuildingUnique />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="101294">
+        <Asset>
+            <BaseAssetGUID>100514</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1416000664</GUID>
+                    <Name>kontor_imperial_colony01_02_liyandra</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English />
+                    </LocaText>
+                    <LineID>8512</LineID>
+                </Text>
+                <Blocking>
+                    <GroundDecalAsset>102460</GroundDecalAsset>
+                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                </Blocking>
+                <Building>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
+                </Building>
+                <Cost />
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                </Selection>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <Filename>data/graphics/buildings/special/kontor_colony01_02/kontor_colony01_02.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <OverrideDefaultIcon>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc15/icon_kontor_newworld.png</OverrideDefaultIcon>
+                    </Skins>
+                </Object>
+                <Constructable />
+                <Mesh />
+                <SoundEmitter />
+                <Locked />
+                <Infolayer />
+                <FeedbackController />
+                <Warehouse />
+                <LogisticNode />
+                <DistributionCenter>
+                    <KontorUpgrades>
+                        <Main>
+                            <Asset>1416000661</Asset>
+                        </Main>
+                        <Imperial>
+                            <Asset>1416000664</Asset>
+                        </Imperial>
+                    </KontorUpgrades>
+                </DistributionCenter>
+                <MinimapToken />
+                <AmbientMoodProvider />
+                <LoadingPier />
+                <StorageBase />
+                <Attackable />
+                <Upgradable>
+                    <NextGUID>1416000665</NextGUID>
+                </Upgradable>
+                <Maintenance />
+                <Pausable />
+                <UpgradeList />
+                <Culture />
+                <QuestObject />
+                <Attacker>
+                    <Turrets>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <TurretCfg>data/graphics/buildings/special/harbor_05_colony01/harbor_05_colony01_turret.cfg</TurretCfg>
+                        </Item>
+                    </Turrets>
+                </Attacker>
+                <CommandQueue />
+                <BuildingUnique />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="101295">
+        <Asset>
+            <BaseAssetGUID>100515</BaseAssetGUID>
+            <Values>
+                <Standard>
+                    <GUID>1416000665</GUID>
+                    <Name>kontor_imperial_colony01_03_liyandra</Name>
+                </Standard>
+                <Text>
+                    <LocaText>
+                        <English />
+                    </LocaText>
+                    <LineID>8513</LineID>
+                </Text>
+                <Blocking>
+                    <GroundDecalAsset>102460</GroundDecalAsset>
+                    <GroundDecalInvisible>102459</GroundDecalInvisible>
+                </Blocking>
+                <Building>
+                    <AssociatedRegions>Mod1</AssociatedRegions>
+                </Building>
+                <Cost>
+                    <Costs>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>1</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>1</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>2</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>2</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>3</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>3</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>4</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>4</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <Amount>0</Amount>
+                        </Item>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>5</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>5</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                        </Item>
+                    </Costs>
+                </Cost>
+                <Selection>
+                    <OnSelection>
+                        <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                        <Values>
+                            <ActionList />
+                        </Values>
+                    </OnSelection>
+                </Selection>
+                <Object>
+                    <Variations>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <Filename>data/graphics/buildings/special/kontor_colony01_03/kontor_colony01_03.cfg</Filename>
+                        </Item>
+                    </Variations>
+                    <Skins>
+                        <OverrideDefaultIcon>data/ui/2kimages/main/3dicons/ornaments/cosmetic_dlc15/icon_kontor_newworld.png</OverrideDefaultIcon>
+                    </Skins>
+                </Object>
+                <Constructable />
+                <Mesh />
+                <SoundEmitter />
+                <Locked />
+                <Infolayer />
+                <FeedbackController />
+                <Warehouse />
+                <LogisticNode />
+                <DistributionCenter>
+                    <KontorUpgrades>
+                        <Main>
+                            <Asset>1416000662</Asset>
+                        </Main>
+                        <Imperial>
+                            <Asset>1416000665</Asset>
+                        </Imperial>
+                    </KontorUpgrades>
+                </DistributionCenter>
+                <MinimapToken />
+                <AmbientMoodProvider />
+                <LoadingPier />
+                <StorageBase />
+                <Attackable />
+                <Upgradable>
+                    <NextGUID>0</NextGUID>
+                    <UpgradeCost />
+                </Upgradable>
+                <Maintenance />
+                <Pausable />
+                <UpgradeList />
+                <Culture />
+                <QuestObject />
+                <Attacker>
+                    <Turrets>
+                        <Item>
+                            <VectorElement>
+                                <InheritedIndex>0</InheritedIndex>
+                                <InheritanceMapV2>
+                                    <Entry>
+                                        <TemplateName>HarborWarehouse7</TemplateName>
+                                        <Index>0</Index>
+                                    </Entry>
+                                </InheritanceMapV2>
+                            </VectorElement>
+                            <TurretCfg>data/graphics/buildings/special/harbor_05_colony01/harbor_05_colony01_turret.cfg</TurretCfg>
+                        </Item>
+                    </Turrets>
+                </Attacker>
+                <CommandQueue />
+                <BuildingUnique />
+            </Values>
+        </Asset>
+    </ModOp>
+
+    <!-- Region Liyandra (1416000658). Copied from Region Zinjira (2001203301), which
+         was copied verbatim from Region South America (5000001), with the GUID, Name, ID,
+         RegionID (Mod1), DistributionCenter (1416000660), SlotBuildings (Clay Pit
+         1416000239), ConstructionMaterialList (timber 1010196, Mud Bricks 114402,
+         Palm Leaves 1888999915, Bricks 1010205, Steel Beams 1010218, Windows 1010207,
+         Reinforced Concrete 1010202, Stucco 1416000162) written as plain Item/Asset
+         rows, the shape Region Marudia (2001202006) loads with — the copied
+         VectorElement rows inherited indices 5 to 7, and the Region template has
+         only five default rows (0 to 4), so 5 to 7 pointed at nothing.
+         AllowedFertilities (the 11 Liyandra fertilities), Residence (Pioneer
+         house 1416000144) and Text (LineID 1416000659) changed. RegionID Mod1 puts the
+         Liyandra construction menu and fertility sets on the SBR Mod1 slot. -->
+    <ModOp Type="addNextSibling" GUID="5000001">
+        <Asset>
+            <Template>Region</Template>
+            <Values>
+                <Standard>
+                    <GUID>1416000658</GUID>
+                    <Name>Region Liyandra</Name>
+                    <IconFilename>data/ui/2kimages/main/icons/icon_session_liyandra.png</IconFilename>
+                    <ID>RegionLiyandra</ID>
+                </Standard>
+                <Region>
+                    <Ambiente>Region_map_global</Ambiente>
+                    <RegionID>Mod1</RegionID>
+                    <FeedbackDescription>141486</FeedbackDescription>
+                    <AnimalDescription>141553</AnimalDescription>
+                    <Street>2001229801</Street>
+                    <DistributionCenter>1416000660</DistributionCenter>
+                    <AllowedWeather>Rain</AllowedWeather>
+                    <SlotBuildings>
+                        <Clay>
+                            <Building>1416000239</Building>
+                        </Clay>
+                    </SlotBuildings>
+                    <ConstructionMaterialList>
+                        <Item>
+                            <Asset>1010196</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>114402</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1888999915</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1010205</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1010218</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1010207</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1010202</Asset>
+                        </Item>
+                        <Item>
+                            <Asset>1416000162</Asset>
+                        </Item>
+                    </ConstructionMaterialList>
+                    <CityNames>
+                        <Item>
+                            <Name>1416000678</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000679</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000680</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000681</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000682</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000683</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000684</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000685</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000686</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000687</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000688</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000689</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000690</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000691</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000692</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000693</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000694</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000695</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000696</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000697</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000698</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000699</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000700</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000701</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000702</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000703</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000704</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000705</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000706</Name>
+                        </Item>
+                        <Item>
+                            <Name>1416000707</Name>
+                        </Item>
+                    </CityNames>
+                    <DistributionCenterGhost>101629</DistributionCenterGhost>
+                    <CliffDistributionCenterGhost>2632</CliffDistributionCenterGhost>
+                    <QuayGroundDecal>100446</QuayGroundDecal>
+                    <QuayInvisibleGroundDecal>101008</QuayInvisibleGroundDecal>
+                    <PredefinedCityNames>
+                        <Test_Doedel>
+                            <Names>
+                                <Item>
+                                    <Name>600832</Name>
+                                </Item>
+                                <Item>
+                                    <Name>600833</Name>
+                                </Item>
+                                <Item>
+                                    <Name>600834</Name>
+                                </Item>
+                            </Names>
+                        </Test_Doedel>
+                        <Second_ai_01_Jorgensen>
+                            <Names>
+                                <Item>
+                                    <Name>22700</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22701</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22702</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22703</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22704</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22705</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22706</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22707</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22708</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22709</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22820</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22821</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22822</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22823</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22824</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22825</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22826</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22827</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22845</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22829</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22830</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22831</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22832</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22833</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22834</Name>
+                                </Item>
+                            </Names>
+                        </Second_ai_01_Jorgensen>
+                        <Second_ai_02_Qing>
+                            <Names>
+                                <Item>
+                                    <Name>22720</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22721</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22722</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22723</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22724</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22725</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22726</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22727</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22728</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22729</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22836</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22989</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22990</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22991</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22992</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22993</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22994</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22995</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22996</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22997</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22998</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22999</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23000</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23001</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23002</Name>
+                                </Item>
+                            </Names>
+                        </Second_ai_02_Qing>
+                        <Second_ai_03_Wibblesock>
+                            <Names>
+                                <Item>
+                                    <Name>22710</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22711</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22712</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22713</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22714</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22715</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22716</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22717</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22718</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22719</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22835</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22846</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22847</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22848</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22849</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22850</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22851</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22852</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22853</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22854</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22855</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22856</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22857</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22858</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22859</Name>
+                                </Item>
+                            </Names>
+                        </Second_ai_03_Wibblesock>
+                        <Second_ai_04_Smith>
+                            <Names>
+                                <Item>
+                                    <Name>22770</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22771</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22772</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22773</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22774</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22775</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22776</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22777</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22778</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22779</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22841</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23060</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23061</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23062</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23063</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23064</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23065</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23066</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23067</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23068</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23069</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23070</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23071</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23072</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23073</Name>
+                                </Item>
+                            </Names>
+                        </Second_ai_04_Smith>
+                        <Second_ai_05_OMara>
+                            <Names>
+                                <Item>
+                                    <Name>22730</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22731</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22732</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22733</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22734</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22735</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22736</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22737</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22738</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22739</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22837</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23003</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23004</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23005</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23005</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23006</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23007</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23008</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23009</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23010</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23011</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23012</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23013</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23014</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23015</Name>
+                                </Item>
+                            </Names>
+                        </Second_ai_05_OMara>
+                        <Second_ai_06_Gasparov>
+                            <Names>
+                                <Item>
+                                    <Name>22750</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22751</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22752</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22753</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22754</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22755</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22756</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22757</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22758</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22759</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22839</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23032</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23033</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23034</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23035</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23036</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23037</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23038</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23039</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23040</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23041</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23042</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23043</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23044</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23045</Name>
+                                </Item>
+                            </Names>
+                        </Second_ai_06_Gasparov>
+                        <Second_ai_07_von_Malching>
+                            <Names>
+                                <Item>
+                                    <Name>22740</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22741</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22742</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22743</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22744</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22745</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22746</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22747</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22748</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22749</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22838</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23018</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23019</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23020</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23021</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23022</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23023</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23024</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23025</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23026</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23027</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23028</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23029</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23030</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23031</Name>
+                                </Item>
+                            </Names>
+                        </Second_ai_07_von_Malching>
+                        <Second_ai_08_Gravez>
+                            <Names>
+                                <Item>
+                                    <Name>22790</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22791</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22792</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22793</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22794</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22795</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22796</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22797</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22798</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22799</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22843</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23101</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23100</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23099</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23098</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23097</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23096</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23095</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23094</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23093</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23092</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23091</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23090</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23089</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23088</Name>
+                                </Item>
+                            </Names>
+                        </Second_ai_08_Gravez>
+                        <Second_ai_09_Silva>
+                            <Names>
+                                <Item>
+                                    <Name>22780</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22781</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22782</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22783</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22784</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22785</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22786</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22787</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22788</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22789</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22842</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23074</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23075</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23076</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23077</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23078</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23079</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23080</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23081</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23082</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23083</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23084</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23085</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23086</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23087</Name>
+                                </Item>
+                            </Names>
+                        </Second_ai_09_Silva>
+                        <Second_ai_10_Hunt>
+                            <Names>
+                                <Item>
+                                    <Name>22800</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22801</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22802</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22803</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22804</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22805</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22806</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22807</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22808</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22809</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22844</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23102</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23103</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23104</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23105</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23106</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23107</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23108</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23109</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23110</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23111</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23112</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23113</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23114</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23115</Name>
+                                </Item>
+                            </Names>
+                        </Second_ai_10_Hunt>
+                        <Second_ai_11_Mercier>
+                            <Names>
+                                <Item>
+                                    <Name>22760</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22761</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22762</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22763</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22764</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22765</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22766</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22767</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22768</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22769</Name>
+                                </Item>
+                                <Item>
+                                    <Name>22840</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23046</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23047</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23048</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23049</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23050</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23051</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23052</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23053</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23054</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23055</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23056</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23057</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23058</Name>
+                                </Item>
+                                <Item>
+                                    <Name>23059</Name>
+                                </Item>
+                            </Names>
+                        </Second_ai_11_Mercier>
+                    </PredefinedCityNames>
+                    <AllowedFertilities>
+                        <Item>
+                            <Fertility>1010576</Fertility>
+                        </Item>
+                        <Item>
+                            <Fertility>6250</Fertility>
+                        </Item>
+                        <Item>
+                            <Fertility>114343</Fertility>
+                        </Item>
+                        <Item>
+                            <Fertility>1416000548</Fertility>
+                        </Item>
+                        <Item>
+                            <Fertility>1416000549</Fertility>
+                        </Item>
+                        <Item>
+                            <Fertility>1416000550</Fertility>
+                        </Item>
+                        <Item>
+                            <Fertility>1889000384</Fertility>
+                        </Item>
+                        <Item>
+                            <Fertility>1416000557</Fertility>
+                        </Item>
+                        <Item>
+                            <Fertility>1416000556</Fertility>
+                        </Item>
+                        <Item>
+                            <Fertility>1416000554</Fertility>
+                        </Item>
+                        <Item>
+                            <Fertility>1416000555</Fertility>
+                        </Item>
+                    </AllowedFertilities>
+                    <Trees>
+                        <Lumberjack>
+                            <GUID>100722</GUID>
+                            <PlantPercent>80</PlantPercent>
+                        </Lumberjack>
+                        <Hunter>
+                            <GUID>100722</GUID>
+                            <PlantPercent>80</PlantPercent>
+                        </Hunter>
+                        <Hunter2>
+                            <GUID>100722</GUID>
+                            <PlantPercent>100</PlantPercent>
+                        </Hunter2>
+                        <Coconut>
+                            <GUID>133003</GUID>
+                            <Prio>1</Prio>
+                            <PlantPercent>100</PlantPercent>
+                        </Coconut>
+                        <Camphor>
+                            <GUID>133026</GUID>
+                            <Prio>2</Prio>
+                            <PlantPercent>50</PlantPercent>
+                        </Camphor>
+                        <Citrus>
+                            <GUID>133027</GUID>
+                            <Prio>3</Prio>
+                            <PlantPercent>100</PlantPercent>
+                        </Citrus>
+                        <LeafTrees>
+                            <GUID>133885</GUID>
+                            <PlantPercent>60</PlantPercent>
+                        </LeafTrees>
+                        <FirTrees>
+                            <GUID>133886</GUID>
+                            <PlantPercent>60</PlantPercent>
+                        </FirTrees>
+                    </Trees>
+                    <CoastGUIDReplacements>
+                        <Item>
+                            <OldGUID>2001229801</OldGUID>
+                            <NewGUID>2001229804</NewGUID>
+                        </Item>
+                        <Item>
+                            <OldGUID>2001229802</OldGUID>
+                            <NewGUID>2001229804</NewGUID>
+                        </Item>
+                        <Item>
+                            <OldGUID>2001229807</OldGUID>
+                            <NewGUID>2001229808</NewGUID>
+                        </Item>
+                        <Item>
+                            <OldGUID>1010165</OldGUID>
+                            <NewGUID>80138</NewGUID>
+                        </Item>
+                        <Item>
+                            <OldGUID>1010183</OldGUID>
+                            <NewGUID>80138</NewGUID>
+                        </Item>
+                    </CoastGUIDReplacements>
+                    <Residence>1416000144</Residence>
+                    <ElectricityUnlock>5164</ElectricityUnlock>
+                </Region>
+                <Text>
+                    <LocaText>
+                        <English>
+                            <Text>Liyandra</Text>
+                            <Status>Exported</Status>
+                        </English>
+                    </LocaText>
+                    <LineID>1416000659</LineID>
+                </Text>
+                <Locked />
+                <RequiredSoundBanks>
+                    <SoundBanks>
+                        <Item>
+                            <Bank>234862</Bank>
+                        </Item>
+                        <Item>
+                            <Bank>234869</Bank>
+                        </Item>
+                        <Item>
+                            <Bank>204842</Bank>
+                        </Item>
+                        <Item>
+                            <Bank>204848</Bank>
+                        </Item>
+                    </SoundBanks>
+                </RequiredSoundBanks>
+            </Values>
+        </Asset>
+    </ModOp>
+</ModOps>

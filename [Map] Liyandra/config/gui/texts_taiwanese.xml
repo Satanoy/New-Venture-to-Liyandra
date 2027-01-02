@@ -1,0 +1,136 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>1416000652</GUID>
+      <Text>Liyandra</Text>
+    </Text>
+    <Text>
+      <GUID>1416000654</GUID>
+      <Text>Enter "Liyandra"</Text>
+    </Text>
+    <Text>
+      <GUID>1416000659</GUID>
+      <Text>利揚德拉</Text>
+    </Text>
+    <Text>
+      <GUID>1416000678</GUID>
+      <Text>Blackthorne Landing</Text>
+    </Text>
+    <Text>
+      <GUID>1416000679</GUID>
+      <Text>Alistair's Hope</Text>
+    </Text>
+    <Text>
+      <GUID>1416000680</GUID>
+      <Text>Crown's Reach</Text>
+    </Text>
+    <Text>
+      <GUID>1416000681</GUID>
+      <Text>First Anchor</Text>
+    </Text>
+    <Text>
+      <GUID>1416000682</GUID>
+      <Text>Venture Bay</Text>
+    </Text>
+    <Text>
+      <GUID>1416000683</GUID>
+      <Text>Lanternwick</Text>
+    </Text>
+    <Text>
+      <GUID>1416000684</GUID>
+      <Text>Hearthmoor</Text>
+    </Text>
+    <Text>
+      <GUID>1416000685</GUID>
+      <Text>Quiet Haven</Text>
+    </Text>
+    <Text>
+      <GUID>1416000686</GUID>
+      <Text>Candlebrook</Text>
+    </Text>
+    <Text>
+      <GUID>1416000687</GUID>
+      <Text>Bellhollow</Text>
+    </Text>
+    <Text>
+      <GUID>1416000688</GUID>
+      <Text>Marutham</Text>
+    </Text>
+    <Text>
+      <GUID>1416000689</GUID>
+      <Text>Mullai</Text>
+    </Text>
+    <Text>
+      <GUID>1416000690</GUID>
+      <Text>Thendral</Text>
+    </Text>
+    <Text>
+      <GUID>1416000691</GUID>
+      <Text>Aruviyur</Text>
+    </Text>
+    <Text>
+      <GUID>1416000692</GUID>
+      <Text>Solaivanam</Text>
+    </Text>
+    <Text>
+      <GUID>1416000693</GUID>
+      <Text>Sirpiyur</Text>
+    </Text>
+    <Text>
+      <GUID>1416000694</GUID>
+      <Text>Deepamedu</Text>
+    </Text>
+    <Text>
+      <GUID>1416000695</GUID>
+      <Text>Pavalathurai</Text>
+    </Text>
+    <Text>
+      <GUID>1416000696</GUID>
+      <Text>Palingumedu</Text>
+    </Text>
+    <Text>
+      <GUID>1416000697</GUID>
+      <Text>Kilinjal</Text>
+    </Text>
+    <Text>
+      <GUID>1416000698</GUID>
+      <Text>Meridian Isle</Text>
+    </Text>
+    <Text>
+      <GUID>1416000699</GUID>
+      <Text>Starglass</Text>
+    </Text>
+    <Text>
+      <GUID>1416000700</GUID>
+      <Text>Halcyon Point</Text>
+    </Text>
+    <Text>
+      <GUID>1416000701</GUID>
+      <Text>Inkwell</Text>
+    </Text>
+    <Text>
+      <GUID>1416000702</GUID>
+      <Text>Arivagam</Text>
+    </Text>
+    <Text>
+      <GUID>1416000703</GUID>
+      <Text>Charterhall</Text>
+    </Text>
+    <Text>
+      <GUID>1416000704</GUID>
+      <Text>Queen's Seal</Text>
+    </Text>
+    <Text>
+      <GUID>1416000705</GUID>
+      <Text>Regent's Rest</Text>
+    </Text>
+    <Text>
+      <GUID>1416000706</GUID>
+      <Text>Concordia</Text>
+    </Text>
+    <Text>
+      <GUID>1416000707</GUID>
+      <Text>Highcourt</Text>
+    </Text>
+  </ModOp>
+</ModOps>
