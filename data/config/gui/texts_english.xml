@@ -1,0 +1,2302 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+<!-- START Products-->
+    <!-- Raw Lac-->
+     <Text>
+      <GUID>1416000000</GUID>
+      <Text>Raw Lac</Text>
+    </Text>
+    <!-- Raw Lac-->
+     <Text>
+      <GUID>1416000099</GUID>
+      <Text>Sheep</Text>
+    </Text>
+    <!-- Shellac -->
+     <Text>
+      <GUID>1416000003</GUID>
+      <Text>Shellac</Text>
+    </Text>
+    <!-- Gum Arabic-->
+     <Text>
+      <GUID>1416000002</GUID>
+      <Text>Gum Arabic</Text>
+    </Text>
+   <!-- Regimental Pipe-->
+     <Text>
+      <GUID>1416000030</GUID>
+      <Text>Regimental Pipe</Text>
+    </Text>
+   <!-- Memo Book-->
+     <Text>
+      <GUID>1416000031</GUID>
+      <Text>Memo Book</Text>
+    </Text>
+   <!-- Lorgnettes-->
+     <Text>
+      <GUID>1416000034</GUID>
+      <Text>Lorgnettes</Text>
+    </Text>
+   <!-- Enamel-->
+     <Text>
+      <GUID>1416000036</GUID>
+      <Text>Enamel</Text>
+    </Text>
+   <!-- Ebonite-->
+     <Text>
+      <GUID>1416000037</GUID>
+      <Text>Ebonite</Text>
+    </Text>
+   <!-- Umbrellas-->
+     <Text>
+      <GUID>1416000041</GUID>
+      <Text>Umbrellas</Text>
+    </Text>
+   <!-- Calculating Machines-->
+     <Text>
+      <GUID>1416000042</GUID>
+      <Text>Calculating Machines</Text>
+    </Text>
+   <!-- Gem Necklace-->
+     <Text>
+      <GUID>1416000043</GUID>
+      <Text>Gem Necklace</Text>
+    </Text>
+   <!-- Iron Cast-->
+     <Text>
+      <GUID>1416000045</GUID>
+      <Text>Iron Cast</Text>
+    </Text>
+   <!-- Laundry Equipment-->
+     <Text>
+      <GUID>1416000046</GUID>
+      <Text>Laundry Equipment</Text>
+    </Text>
+   <!-- Vaccum Cleaner -->
+     <Text>
+      <GUID>1416000137</GUID>
+      <Text>Vacuum Cleaner</Text>
+     </Text>
+   <!-- Rotary Iron-->
+     <Text>
+      <GUID>1416000048</GUID>
+      <Text>Rotary Iron</Text>
+     </Text>
+   <!-- Wash Board-->
+     <Text>
+      <GUID>1416000049</GUID>
+      <Text>Wash Board</Text>
+     </Text>
+   <!-- valets-->
+     <Text>
+      <GUID>1416000093</GUID>
+      <Text>Valets</Text>
+     </Text>
+   <!-- Stove -->
+     <Text>
+      <GUID>1416000044</GUID>
+      <Text>Stove</Text>
+     </Text>
+   <!-- Nickel-->
+     <Text>
+      <GUID>1416000126</GUID>
+      <Text>Nickel Ore</Text>
+     </Text>
+   <!-- Raney Nickel-->
+     <Text>
+      <GUID>1416000127</GUID>
+      <Text>Raney Nickel</Text>
+     </Text>
+   <!-- polish-->
+     <Text>
+      <GUID>1416000128</GUID>
+      <Text>Polish</Text>
+     </Text>
+    <!-- Snakes-->
+     <Text>
+      <GUID>1416000153</GUID>
+      <Text>Snakes</Text>
+     </Text>
+    <!-- Snakes Skin-->
+     <Text>
+      <GUID>1416000154</GUID>
+      <Text>Snake Skin</Text>
+     </Text>
+    <!-- Stucco-->
+     <Text>
+      <GUID>1416000162</GUID>
+      <Text>Stucco</Text>
+     </Text>
+    <!-- Mother-Of-Pearl -->
+     <Text>
+      <GUID>1416000164</GUID>
+      <Text>Mother-Of-Pearl</Text>
+     </Text>
+    <!--Tin Ore -->
+     <Text>
+      <GUID>1416000166</GUID>
+      <Text>Tin Ore</Text>
+     </Text>
+    <!--Abrasives-->
+     <Text>
+      <GUID>1416000120</GUID>
+      <Text>Abrasives</Text>
+     </Text>
+    <!--Coffee Grinder-->
+     <Text>
+      <GUID>1416000108</GUID>
+      <Text>Coffee Grinder</Text>
+     </Text>
+    <!-- Bronze-->
+     <Text>
+      <GUID>1416000323</GUID>
+      <Text>Bronze</Text>
+     </Text>
+    <!-- Monocle Magnifying Glass-->
+     <Text>
+      <GUID>1416000314</GUID>
+      <Text>Monocle Magnifying Glass</Text>
+     </Text>
+    <!-- Signet-->
+     <Text>
+      <GUID>1416000123</GUID>
+      <Text>Stamp Signet</Text>
+     </Text>
+    <!-- Sun Balm-->
+     <Text>
+      <GUID>1416000315</GUID>
+      <Text>Sun Balm</Text>
+     </Text>
+<!-- START services-->
+    <!--Duel Grounds-->
+     <Text>
+      <GUID>1416000183</GUID>
+      <Text>Duel Grounds</Text>
+     </Text>
+    <!--Gourmet Dinner Service-->
+     <Text>
+      <GUID>1416000186</GUID>
+      <Text>Gourmet Dinner Service</Text>
+     </Text>
+    <!--Water Service-->
+     <Text>
+      <GUID>1416000095</GUID>
+      <Text>Water Service</Text>
+     </Text>
+    <!--Financial center-->
+     <Text>
+      <GUID>1416000280</GUID>
+      <Text>Financial Center</Text>
+     </Text>
+    <!--School of Economics-->
+     <Text>
+      <GUID>1416000431</GUID>
+      <Text>School of Economics</Text>
+     </Text>
+    <!--Outfitter-->
+     <Text>
+      <GUID>1416000188</GUID>
+      <Text>Outfitter</Text>
+     </Text>
+    <!--Airballoon Tours-->
+     <Text>
+      <GUID>1416000522</GUID>
+      <Text>Airballoon Tours</Text>
+     </Text>
+    <!--Nature Reserve-->
+     <Text>
+      <GUID>1416000525</GUID>
+      <Text>Nature Reserve</Text>
+     </Text>
+    <!--Wildebeest Habitat-->
+     <Text>
+      <GUID>1416000535</GUID>
+      <Text>Wildebeest Habitat</Text>
+     </Text>
+    <!--Elephant Habitat-->
+     <Text>
+      <GUID>1416000541</GUID>
+      <Text>Elephant Habitat</Text>
+     </Text>
+    <!--tiger Habitat-->
+     <Text>
+      <GUID>1416000542</GUID>
+      <Text>Tiger Habitat</Text>
+     </Text>
+    <!--Peacock Habitat-->
+     <Text>
+      <GUID>1416000545</GUID>
+      <Text>Peacock Habitat</Text>
+     </Text>
+    <!--Souvenir Shop-->
+     <Text>
+      <GUID>1416000563</GUID>
+      <Text>Souvenir Shop</Text>
+     </Text>
+
+<!-- START Agro Buildings-->
+    <!-- Raw Lac Orchard-->
+     <Text>
+      <GUID>1416000001</GUID>
+      <Text>Raw Lac Orchard</Text>
+    </Text>
+    <!-- Agarwood Lumberjack-->
+     <Text>
+      <GUID>1416000259</GUID>
+      <Text>Agarwood Lumberjack</Text>
+    </Text>
+    <!-- Myrthle Heath Orchard-->
+     <Text>
+      <GUID>1416000014</GUID>
+      <Text>Gum Arabic Orchard</Text>
+    </Text>
+    <!-- Timber Yard-->
+     <Text>
+      <GUID>1416000236</GUID>
+      <Text>Timber Yard</Text>
+    </Text>
+    <!-- Mango Orchard-->
+     <Text>
+      <GUID>1416000216</GUID>
+      <Text>Mango Orchard</Text>
+    </Text>
+    <!-- Curcuma Farmd-->
+     <Text>
+      <GUID>1416000134</GUID>
+      <Text>Curcuma Farm</Text>
+    </Text>
+    <!-- Curcuma Field-->
+     <Text>
+      <GUID>1416000135</GUID>
+      <Text>Curcuma Field</Text>
+    </Text>
+    <!-- Snakes Hunter's Cabin-->
+    <Text>
+      <GUID>1416000155</GUID>
+      <Text>Snakes Hunter's Cabin</Text>
+    </Text>
+    <!-- Peacock Hunter's Cabin-->
+    <Text>
+      <GUID>1416000252</GUID>
+      <Text>Peacock Hunter's Cabin</Text>
+    </Text>
+    <!-- Clam Farm -->
+     <Text>
+      <GUID>1416000165</GUID>
+      <Text>Clams Farm</Text>
+    </Text>
+    <!-- Hunting Cabin-->
+    <Text>
+      <GUID>1416000173</GUID>
+      <Text>Hunting Cabin</Text>
+    </Text>
+    <!-- Aloe Vera Farm-->
+    <Text>
+      <GUID>1416000191</GUID>
+      <Text>Aloe Vera Farm</Text>
+    </Text>
+    <!-- Aloe Vera Farm Field-->
+    <Text>
+      <GUID>1416000192</GUID>
+      <Text>Aloe Vera Farm Field</Text>
+    </Text>
+    <!-- Cotton Farm-->
+    <Text>
+      <GUID>1416000217</GUID>
+      <Text>Cotton Farm</Text>
+    </Text>
+    <!-- Cotton Farm Field-->
+    <Text>
+      <GUID>1416000218</GUID>
+      <Text>Cotton Farm Field</Text>
+    </Text>
+     <!-- Garic Farm-->
+    <Text>
+      <GUID>1416000225</GUID>
+      <Text>Garlic Farm</Text>
+    </Text>
+    <!-- Garlic Farm Field-->
+    <Text>
+      <GUID>1416000226</GUID>
+      <Text>Garlic Farm Field</Text>
+    </Text>
+    <!-- Herbs Farm-->
+    <Text>
+      <GUID>1416000219</GUID>
+      <Text>Herbs Farm</Text>
+    </Text>
+    <!-- Cotton Farm Field-->
+    <Text>
+      <GUID>1416000220</GUID>
+      <Text>Herbs Farm Field</Text>
+    </Text>
+    <!-- Ginger Farm-->
+    <Text>
+      <GUID>1416000221</GUID>
+      <Text>Ginger Farm</Text>
+    </Text>
+    <!-- Ginger Farm Field-->
+    <Text>
+      <GUID>1416000222</GUID>
+      <Text>Ginger Farm Field</Text>
+    </Text>
+    <!-- Flax Farm-->
+    <Text>
+      <GUID>1416000269</GUID>
+      <Text>Flax Farm</Text>
+    </Text>
+    <!-- Flax Farm Field-->
+    <Text>
+      <GUID>1416000270</GUID>
+      <Text>Flax Farm Field</Text>
+    </Text>
+    <!-- Roses Farm -->
+    <Text>
+      <GUID>1416000193</GUID>
+      <Text>Roses Farm</Text>
+    </Text>
+    <!-- Roses Farm Field-->
+    <Text>
+      <GUID>1416000194</GUID>
+      <Text>Roses Farm Field</Text>
+    </Text>
+    <!-- Orchard Palm Leaves-->
+    <Text>
+      <GUID>1416000214</GUID>
+      <Text>Orchard Palm Leaves</Text>
+    </Text>
+    <!-- Orchard Palm Leaves-->
+    <Text>
+      <GUID>1416000215</GUID>
+      <Text>Cinnamon Orchard</Text>
+    </Text>
+    <!-- Charcoal Kiln-->
+    <Text>
+      <GUID>1416000267</GUID>
+      <Text>Charcoal Kiln</Text>
+    </Text>
+    <!-- Charcoal Kiln-->
+    <Text>
+      <GUID>1416000268</GUID>
+      <Text>Berry Gatherer's Cabin</Text>
+    </Text>
+    <!-- Potashworks Forest-->
+    <Text>
+      <GUID>1416000300</GUID>
+      <Text>Potashworks Forest</Text>
+    </Text>
+    <!-- Tiger Hunter's Cabin-->
+    <Text>
+      <GUID>1416000301</GUID>
+      <Text>Tiger Hunter's Cabin</Text>
+    </Text>
+    <!-- Rice Plantation-->
+    <Text>
+      <GUID>1416000398</GUID>
+      <Text>Rice Plantation</Text>
+    </Text>
+    <!-- Rice Field-->
+    <Text>
+      <GUID>1416000399</GUID>
+      <Text>Rice Field</Text>
+    </Text>
+<!-- START Animal farms-->
+    <Text>
+      <GUID>1416000262</GUID>
+      <Text>Sheep Farm: Wool</Text>
+    </Text>
+    <Text>
+      <GUID>1416000263</GUID>
+      <Text>Sheep Pasture</Text>
+    </Text>
+    <Text>
+      <GUID>1416000264</GUID>
+      <Text>Sheep Farm: Sheep</Text>
+    </Text>
+<!-- START Services Buildings-->
+   <Text>
+      <GUID>1416000028</GUID>
+      <Text>Financial Center</Text>
+   </Text>
+   <Text>
+      <GUID>1416000029</GUID>
+      <Text>From these hallowed halls, the true elite orchestrate their grandest commercial ventures across the distant seas</Text>
+   </Text>
+   <Text>
+      <GUID>1416000106</GUID>
+      <Text>Valet School</Text>
+   </Text>
+   <Text>
+      <GUID>1416000184</GUID>
+      <Text>Duel Grounds</Text>
+   </Text>
+   <Text>
+      <GUID>1416000187</GUID>
+      <Text>Gourmet Dinner Service</Text>
+   </Text>
+   <Text>
+      <GUID>1416000243</GUID>
+      <Text>Water Well</Text>
+    </Text>
+    <Text>
+      <GUID>1416000244</GUID>
+      <Text>Provide your population with a supply of clean water.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000247</GUID>
+      <Text>Church</Text>
+    </Text>
+    <Text>
+      <GUID>1416000248</GUID>
+      <Text>Variety Theatre</Text>
+    </Text>
+    <Text>
+      <GUID>1416000249</GUID>
+      <Text>Variety Theatre</Text>
+    </Text>
+    <Text>
+      <GUID>1416000381</GUID>
+      <Text>Desalination Plant</Text>
+    </Text>
+    <Text>
+      <GUID>1416000420</GUID>
+      <Text>Coal Power Plant</Text>
+    </Text>
+    <Text>
+      <GUID>1416000422</GUID>
+      <Text>School</Text>
+    </Text>
+    <Text>
+      <GUID>1416000423</GUID>
+      <Text>Hospital</Text>
+    </Text>
+    <Text>
+      <GUID>1416000424</GUID>
+      <Text>Police Station</Text>
+    </Text>
+    <Text>
+      <GUID>1416000425</GUID>
+      <Text>Fire Department</Text>
+    </Text>
+    <Text>
+      <GUID>1416000432</GUID>
+      <Text>School of Economics</Text>
+    </Text>
+    <Text>
+      <GUID>1416000433</GUID>
+      <Text>An institution offering advanced instruction in commerce, finance and business administration, preparing skilled economic managers.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000434</GUID>
+      <Text>Mehfil</Text>
+    </Text>
+    <Text>
+      <GUID>1416000435</GUID>
+      <Text>Sthanam</Text>
+    </Text>
+    <Text>
+      <GUID>1416000559</GUID>
+      <Text>University</Text>
+    </Text>
+<!-- START Turists All-->
+    <Text>
+      <GUID>1416000523</GUID>
+      <Text>Airballoon Tour</Text>
+    </Text>
+    <Text>
+      <GUID>1416000524</GUID>
+      <Text>Unforgettable and bucolic sunsets from the heights.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000526</GUID>
+      <Text>Nature Reserve Main Building</Text>
+    </Text>
+    <Text>
+      <GUID>1416000527</GUID>
+      <Text>A protected area preserving local wildlife and vegetation, where visitors can discover the region's natural beauty.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000560</GUID>
+      <Text>Souvenir Shop</Text>
+    </Text>
+    <Text>
+      <GUID>1416000564</GUID>
+      <Text>Hotel</Text>
+    </Text>
+    <Text>
+      <GUID>1416000565</GUID>
+      <Text>Bus Stop</Text>
+    </Text>
+    <Text>
+      <GUID>1416000566</GUID>
+      <Text>Tourism Pier</Text>
+    </Text>
+    <Text>
+      <GUID>1416000567</GUID>
+      <Text>Visitor Pier</Text>
+    </Text>
+    <Text>
+      <GUID>1416000568</GUID>
+      <Text>The visitor is eager to explore Liyandra's exotic landscapes, discovering its wonders and unforgettable experiences.</Text>
+    </Text>
+
+<!-- Start Multy Buildings-->
+   <Text>
+      <GUID>1416000189</GUID>
+      <Text>Pharmacy</Text>
+   </Text>
+   <Text>
+      <GUID>1416000455</GUID>
+      <Text>A specialized pharmacy producing and selling medicinal tinctures made from carefully prepared herbal extracts.</Text>
+   </Text>
+   <Text>
+      <GUID>1416000458</GUID>
+      <Text>Pharmacy: Pills</Text>
+   </Text>
+   <Text>
+      <GUID>1416000459</GUID>
+      <Text>A pharmaceutical workshop manufacturing medicinal pills to provide convenient and reliable treatments for common ailments.</Text>
+   </Text>
+   <Text>
+      <GUID>1416000461</GUID>
+      <Text>Pharmacy: Herbal Ointments</Text>
+   </Text>
+   <Text>
+      <GUID>1416000462</GUID>
+      <Text>A specialized pharmacy preparing herbal ointments and soothing balms from natural plant extracts for medicinal use.</Text>
+   </Text>
+   <Text>
+      <GUID>1416000452</GUID>
+      <Text>Pharmacy</Text>
+   </Text>
+
+   <Text>
+      <GUID>1416000464</GUID>
+      <Text>Outfitter</Text>
+   </Text>
+   <Text>
+      <GUID>1416000469</GUID>
+      <Text>Outfitter: Tiger-Fur Coats</Text>
+   </Text>
+   <Text>
+      <GUID>1416000470</GUID>
+      <Text>A specialized outfitter offering luxurious tiger-fur coats, prized for their warmth and distinctive appearance.</Text>
+   </Text>
+   <Text>
+      <GUID>1416000472</GUID>
+      <Text>Outfitter: Handbags</Text>
+   </Text>
+   <Text>
+      <GUID>1416000473</GUID>
+      <Text>A specialized outfitter crafting elegant handbags from fine snakeskin, valued for their distinctive texture and exotic appeal.</Text>
+   </Text>
+   <Text>
+      <GUID>1416000475</GUID>
+      <Text>Outfitter: Ankle Boots</Text>
+   </Text>
+   <Text>
+      <GUID>1416000476</GUID>
+      <Text>A specialized outfitter producing elegant ankle boots crafted from fine leather and carefully finished materials.</Text>
+   </Text>
+
+   <Text>
+      <GUID>1416000478</GUID>
+      <Text>Restaurant</Text>
+   </Text>
+   <Text>
+      <GUID>1416000480</GUID>
+      <Text>Restaurant: Spiced Idliss</Text>
+   </Text>
+   <Text>
+      <GUID>1416000481</GUID>
+      <Text>A restaurant serving delicious steamed idlis seasoned with aromatic spices and local herbs.</Text>
+   </Text>
+   <Text>
+      <GUID>1416000485</GUID>
+      <Text>Restaurant: Rice with Mango</Text>
+   </Text>
+   <Text>
+      <GUID>1416000486</GUID>
+      <Text>A restaurant serving fragrant rice accompanied by fresh mango, combining simple ingredients into a delicious local dish.</Text>
+   </Text>
+   <Text>
+      <GUID>1416000490</GUID>
+      <Text>Restaurant: Clam Kuzhambu</Text>
+   </Text>
+   <Text>
+      <GUID>1416000491</GUID>
+      <Text>A restaurant serving clam kuzhambu, a rich and aromatic curry prepared with fresh clams and local spices.</Text>
+   </Text>
+   <Text>
+      <GUID>1416000495</GUID>
+      <Text>Restaurant: Aattiraichchi Kuzhambu</Text>
+   </Text>
+   <Text>
+      <GUID>1416000496</GUID>
+      <Text>A restaurant serving a rich and spicy meat curry, slowly cooked with aromatic herbs and traditional local spices.</Text>
+   </Text>
+
+<!-- Start Recipe List-->
+    <Text>
+      <GUID>1416000453</GUID>
+      <Text>Pharmacy</Text>
+    </Text>
+    <Text>
+      <GUID>1416000454</GUID>
+      <Text>A small establishment providing medicinal remedies, herbal treatments and essential healthcare to the local population.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000456</GUID>
+      <Text>Medicinal Tincture</Text>
+    </Text>
+    <Text>
+      <GUID>1416000455</GUID>
+      <Text>A specialized pharmacy producing and selling medicinal tinctures made from carefully prepared herbal extracts.</Text>
+    </Text>
+   <Text>
+      <GUID>1416000460</GUID>
+      <Text>Pills</Text>
+   </Text>
+   <Text>
+      <GUID>1416000459</GUID>
+      <Text>A pharmaceutical workshop manufacturing medicinal pills to provide convenient and reliable treatments for common ailments.</Text>
+   </Text>
+   <Text>
+      <GUID>1416000463</GUID>
+      <Text>Herbal Ointments</Text>
+   </Text>
+   <Text>
+      <GUID>1416000462</GUID>
+      <Text>A specialized pharmacy preparing herbal ointments and soothing balms from natural plant extracts for medicinal use.</Text>
+   </Text>
+
+   <Text>
+      <GUID>1416000467</GUID>
+      <Text>Outfitter</Text>
+   </Text>
+   <Text>
+      <GUID>1416000465</GUID>
+      <Text>A workshop producing durable clothing and practical garments for everyday use.</Text>
+   </Text>
+   <Text>
+      <GUID>1416000471</GUID>
+      <Text>Tiger-Fur Coats</Text>
+   </Text>
+   <Text>
+      <GUID>1416000470</GUID>
+      <Text>A specialized outfitter offering luxurious tiger-fur coats, prized for their warmth and distinctive appearance.</Text>
+   </Text>
+   <Text>
+      <GUID>1416000474</GUID>
+      <Text>Handbags</Text>
+   </Text>
+   <Text>
+      <GUID>1416000473</GUID>
+      <Text>A specialized outfitter crafting elegant handbags from fine snakeskin, valued for their distinctive texture and exotic appeal.</Text>
+   </Text>
+   <Text>
+      <GUID>1416000477</GUID>
+      <Text>Ankle Boots</Text>
+   </Text>
+   <Text>
+      <GUID>1416000476</GUID>
+      <Text>A specialized outfitter producing elegant ankle boots crafted from fine leather and carefully finished materials.</Text>
+   </Text>
+
+   <Text>
+      <GUID>1416000479</GUID>
+      <Text>Restaurant</Text>
+   </Text>
+   <Text>
+      <GUID>1416000482</GUID>
+      <Text>Spiced Idliss</Text>
+   </Text>
+   <Text>
+      <GUID>1416000481</GUID>
+      <Text>A restaurant serving delicious steamed idlis seasoned with aromatic spices and local herbs.</Text>
+   </Text>
+   <Text>
+      <GUID>1416000487</GUID>
+      <Text>Rice with Mango</Text>
+   </Text>
+   <Text>
+      <GUID>1416000486</GUID>
+      <Text>A restaurant serving fragrant rice accompanied by fresh mango, combining simple ingredients into a delicious local dish.</Text>
+   </Text>
+   <Text>
+      <GUID>1416000492</GUID>
+      <Text>Clam Kuzhambu</Text>
+   </Text>
+   <Text>
+      <GUID>1416000491</GUID>
+      <Text>A restaurant serving clam kuzhambu, a rich and aromatic curry prepared with fresh clams and local spices.</Text>
+   </Text>
+   <Text>
+      <GUID>1416000497</GUID>
+      <Text>Aattiraichchi Kuzhambu</Text>
+   </Text>
+   <Text>
+      <GUID>1416000496</GUID>
+      <Text>A restaurant serving a rich and spicy meat curry, slowly cooked with aromatic herbs and traditional local spices.</Text>
+   </Text>
+
+<!-- Start Logistics-->
+   <Text>
+      <GUID>1416000426</GUID>
+      <Text>harbour Warehouse</Text>
+   </Text>
+   <Text>
+      <GUID>1416000427</GUID>
+      <Text>Harbour Depot</Text>
+   </Text>
+   <Text>
+      <GUID>1416000428</GUID>
+      <Text>Land Depot</Text>
+   </Text>
+   <Text>
+      <GUID>1416000429</GUID>
+      <Text>City/Small Warehouse</Text>
+   </Text>
+   <Text>
+      <GUID>1416000430</GUID>
+      <Text>Warehouse</Text>
+   </Text>
+   <Text>
+      <GUID>1416000436</GUID>
+      <Text>Pier</Text>
+   </Text>
+   <Text>
+      <GUID>1416000437</GUID>
+      <Text>Harbor Office</Text>
+   </Text>
+   <Text>
+      <GUID>1416000438</GUID>
+      <Text>Town Hall</Text>
+   </Text>
+   <Text>
+      <GUID>1416000439</GUID>
+      <Text>Trade Union</Text>
+   </Text>
+   <Text>
+      <GUID>1416000440</GUID>
+      <Text>Repair Crane</Text>
+   </Text>
+   <Text>
+      <GUID>1416000441</GUID>
+      <Text>Airship Landing Platform</Text>
+   </Text>
+   <Text>
+      <GUID>1416000442</GUID>
+      <Text>Item Module</Text>
+   </Text>
+   <Text>
+      <GUID>1416000443</GUID>
+      <Text>Post Module</Text>
+   </Text>
+   <Text>
+      <GUID>1416000444</GUID>
+      <Text>Commuter Station</Text>
+   </Text>
+<!-- Start Prod buildings-->
+   <Text>
+      <GUID>1416000068</GUID>
+      <Text>Iron Foundry</Text>
+   </Text>
+   <Text>
+      <GUID>1416000072</GUID>
+      <Text>Enamel Works</Text>
+   </Text>
+  <Text>
+      <GUID>1416000079</GUID>
+      <Text>Woodware Manufactory</Text>
+   </Text>
+   <Text>
+      <GUID>1416000083</GUID>
+      <Text>Equipment Factory</Text>
+   </Text>
+  <Text>
+      <GUID>1416000089</GUID>
+      <Text>Raney Nickel Works</Text>
+   </Text>
+   <Text>
+      <GUID>1416000087</GUID>
+      <Text>Mixing Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000130</GUID>
+      <Text>Laundry Machinery Works</Text>
+   </Text>
+   <Text>
+      <GUID>1416000091</GUID>
+      <Text>Precision Foundry</Text>
+   </Text>
+   <Text>
+      <GUID>1416000085</GUID>
+      <Text>Spinning Wheel Factory</Text>
+   </Text>
+   <Text>
+      <GUID>1416000150</GUID>
+      <Text>Pipe Manufactory</Text>
+   </Text>
+   <Text>
+      <GUID>1416000152</GUID>
+      <Text>Games Factory</Text>
+   </Text>
+   <Text>
+      <GUID>1416000124</GUID>
+      <Text>Pencil Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000156</GUID>
+      <Text>Snake skin tanner</Text>
+   </Text>
+   <Text>
+      <GUID>1416000158</GUID>
+      <Text>Bindery</Text>
+   </Text>
+   <Text>
+      <GUID>1416000160</GUID>
+      <Text>Stucco Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000118</GUID>
+      <Text>Kiln</Text>
+   </Text>
+   <Text>
+      <GUID>1416000167</GUID>
+      <Text>Mother of Pearl Cuttery</Text>
+   </Text>
+   <Text>
+      <GUID>1416000169</GUID>
+      <Text>Lorgnettes Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000174</GUID>
+      <Text>Ivory Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000176</GUID>
+      <Text>Swordsmith</Text>
+   </Text>
+   <Text>
+      <GUID>1416000115</GUID>
+      <Text>Coffee Mill Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000185</GUID>
+      <Text>Utensils Factory</Text>
+   </Text>
+   <Text>
+      <GUID>1416000195</GUID>
+      <Text>Rose Water Distillery</Text>
+   </Text>
+   <Text>
+      <GUID>1416000213</GUID>
+      <Text>Spiced Pulver Mill</Text>
+   </Text>
+   <Text>
+      <GUID>1416000223</GUID>
+      <Text>Spiced Pulver Mill</Text>
+   </Text>
+    <Text>
+      <GUID>1416000237</GUID>
+      <Text>Sawmill</Text>
+   </Text>
+   <Text>
+      <GUID>1416000240</GUID>
+      <Text>Tool Workshop I</Text>
+   </Text>
+   <Text>
+      <GUID>1416000253</GUID>
+      <Text>Mud Brick Dry-House</Text>
+   </Text>
+   <Text>
+      <GUID>1416000255</GUID>
+      <Text>Bottle Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000257</GUID>
+      <Text>Ropes Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000260</GUID>
+      <Text>Cotton Mill</Text>
+   </Text>
+    <Text>
+      <GUID>1416000265</GUID>
+      <Text>Skinner's Workshop</Text>
+    </Text>
+    <Text>
+      <GUID>1416000271</GUID>
+      <Text>Spinning Mill</Text>
+    </Text>
+    <Text>
+      <GUID>1416000272</GUID>
+      <Text>Loom</Text>
+    </Text>
+    <Text>
+      <GUID>1416000273</GUID>
+      <Text>Linen Loom</Text>
+    </Text>
+    <Text>
+      <GUID>1416000283</GUID>
+      <Text>Weavery</Text>
+   </Text>
+   <Text>
+      <GUID>1416000285</GUID>
+      <Text>Chappal Workshop</Text>
+   </Text>
+    <Text>
+      <GUID>1416000287</GUID>
+      <Text>Charpai Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000289</GUID>
+      <Text>Paper Mill</Text>
+   </Text>
+   <Text>
+      <GUID>1416000308</GUID>
+      <Text>Industrial Work Clothes Weavery</Text>
+   </Text>
+   <Text>
+      <GUID>1416000310</GUID>
+      <Text>Tiger Fur Coat Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000312</GUID>
+      <Text>Snakes Shoemaker Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000318</GUID>
+      <Text>Ceramics Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000321</GUID>
+      <Text>Incense Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000324</GUID>
+      <Text>Tailoring Suits Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000326</GUID>
+      <Text>Eton Jacket Workshop</Text>
+   </Text>
+    <Text>
+      <GUID>1416000329</GUID>
+      <Text>Saree Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000331</GUID>
+      <Text>Costume Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000338</GUID>
+      <Text>Paai Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000340</GUID>
+      <Text>Pankha Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000342</GUID>
+      <Text>Soap Factory</Text>
+   </Text>
+   <Text>
+      <GUID>1416000344</GUID>
+      <Text>Book Printing House</Text>
+   </Text>
+   <Text>
+      <GUID>1416000111</GUID>
+      <Text>Bronze Foundry</Text>
+   </Text>
+   <Text>
+      <GUID>1416000352</GUID>
+      <Text>Stove Manufacturer</Text>
+   </Text>
+   <Text>
+      <GUID>1416000355</GUID>
+      <Text>Necklace Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000357</GUID>
+      <Text>Ivory Carving Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000359</GUID>
+      <Text>Tarazu Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000361</GUID>
+      <Text>Chess Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000363</GUID>
+      <Text>Oil Lamps Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000365</GUID>
+      <Text>Candle-Maker Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000367</GUID>
+      <Text>Stamp Signet Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000369</GUID>
+      <Text>Umbrella Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000371</GUID>
+      <Text>Tools Manufacturer II</Text>
+   </Text>
+   <Text>
+      <GUID>1416000373</GUID>
+      <Text>Piano String Factory</Text>
+   </Text>
+   <Text>
+      <GUID>1416000374</GUID>
+      <Text>Piano Manufactory</Text>
+   </Text>
+   <Text>
+      <GUID>1416000376</GUID>
+      <Text>Lens Grindery</Text>
+   </Text>
+   <Text>
+      <GUID>1416000378</GUID>
+      <Text>Optician</Text>
+   </Text>
+   <Text>
+      <GUID>1416000395</GUID>
+      <Text>Tungsten Foundry</Text>
+   </Text>
+   <Text>
+      <GUID>1416000405</GUID>
+      <Text>Telescope Workshop</Text>
+   </Text>
+<!-- START food/drinks-->
+   <Text>
+      <GUID>1416000266</GUID>
+      <Text>Lamb Slaughterhouse</Text>
+   </Text>
+   <Text>
+      <GUID>1416000281</GUID>
+      <Text>Liqueur Distillery</Text>
+   </Text>
+   <Text>
+      <GUID>1416000320</GUID>
+      <Text>Tea Drying Works</Text>
+   </Text>
+   <Text>
+      <GUID>1416000396</GUID>
+      <Text>Arrack Distillery</Text>
+   </Text>
+   <Text>
+      <GUID>1416000410</GUID>
+      <Text>Masala Chai House</Text>
+   </Text>
+   <Text>
+      <GUID>1416000412</GUID>
+      <Text>Biryani Kitchen</Text>
+   </Text>
+   <Text>
+      <GUID>1416000414</GUID>
+      <Text>Idlis Kitchen</Text>
+   </Text>
+   <Text>
+      <GUID>1416000416</GUID>
+      <Text>Laddoo Kitchen</Text>
+   </Text>
+   <Text>
+      <GUID>1416000418</GUID>
+      <Text>Pongal Kitchen</Text>
+   </Text>
+<!-- START Chemo Plants-->
+   <Text>
+      <GUID>1416000305</GUID>
+      <Text>Chemical Plant: Oil</Text>
+   </Text>
+    <Text>
+      <GUID>1416000306</GUID>
+      <Text>Chemical Plant: Shellac</Text>
+   </Text>
+   <Text>
+      <GUID>1416000102</GUID>
+      <Text>Chemical Plant: Viscose</Text>
+   </Text>
+    <Text>
+      <GUID>1416000148</GUID>
+      <Text>Chemical Plant: Ebonite </Text>
+   </Text>
+   <Text>
+      <GUID>1416000107</GUID>
+      <Text>Chemical Plant: Glycerine</Text>
+   </Text>
+   <Text>
+      <GUID>1416000149</GUID>
+      <Text>Chemical Plant: Acetyl</Text>
+   </Text>
+   <Text>
+      <GUID>1416000171</GUID>
+      <Text>Chemical Plant: Ink</Text>
+   </Text>
+   <Text>
+      <GUID>1416000334</GUID>
+      <Text>Chemical Plant: Chemical Compounds</Text>
+   </Text>
+<!-- Start Assembly Line-->
+   <Text>
+      <GUID>1416000401</GUID>
+      <Text>Assembly Line: Calculating Machines</Text>
+   </Text>
+   <Text>
+      <GUID>1416000403</GUID>
+      <Text>Assembly Line: Mechanical Amusements</Text>
+   </Text>
+
+<!-- Start Labs-->
+  <Text>
+      <GUID>1416000333</GUID>
+      <Text>Laboratory: Pigments</Text>
+   </Text>
+   <Text>
+      <GUID>1416000346</GUID>
+      <Text>Laboratory: Medicine</Text>
+   </Text>
+   <Text>
+      <GUID>1416000350</GUID>
+      <Text>Laboratory: Sun Balm</Text>
+   </Text>
+   <Text>
+      <GUID>1416000408</GUID>
+      <Text>Fermentation Laboratory</Text>
+   </Text>
+
+<!-- Start Mines-->
+   <Text>
+      <GUID>1416000122</GUID>
+      <Text>Nickel Mine</Text>
+   </Text>
+    <Text>
+      <GUID>1416000117</GUID>
+      <Text>Tin Quarry</Text>
+   </Text>
+   <Text>
+      <GUID>1416000239</GUID>
+      <Text>Clay Pit</Text>
+   </Text>
+   <Text>
+      <GUID>1416000274</GUID>
+      <Text>Iron Mine</Text>
+   </Text>
+   <Text>
+      <GUID>1416000275</GUID>
+      <Text>Sand Mine</Text>
+   </Text>
+   <Text>
+      <GUID>1416000276</GUID>
+      <Text>Copper Mine</Text>
+   </Text>
+   <Text>
+      <GUID>1416000277</GUID>
+      <Text>Minerals Mine</Text>
+   </Text>
+  <Text>
+      <GUID>1416000278</GUID>
+      <Text>Tungsten Mine</Text>
+   </Text>
+   <Text>
+      <GUID>1416000279</GUID>
+      <Text>Gemstones Quarry</Text>
+   </Text>
+
+<!-- Start Modules-->
+   <Text>
+      <GUID>1416000446</GUID>
+      <Text>Sheep Feed Silo</Text>
+   </Text>
+   <Text>
+      <GUID>1416000448</GUID>
+      <Text>Farm Fertilizer Barn</Text>
+   </Text>
+   <Text>
+      <GUID>1416000537</GUID>
+      <Text>Animal Modules </Text>
+   </Text>
+   <Text>
+      <GUID>1416000536</GUID>
+      <Text>Wildebeest Habitat</Text>
+   </Text>
+      <Text>
+      <GUID>1416000538</GUID>
+      <Text>A natural habitat where wildebeest roam freely across open grasslands, grazing on seasonal vegetation.</Text>
+   </Text>
+   <Text>
+      <GUID>1416000539</GUID>
+      <Text>Elephant Habitat</Text>
+   </Text>
+      <Text>
+      <GUID>1416000540</GUID>
+      <Text>A natural habitat providing elephants with open grasslands, scattered trees and plenty of space to roam and forage.</Text>
+   </Text>
+   <Text>
+      <GUID>1416000543</GUID>
+      <Text>Tiger Habitat</Text>
+   </Text>
+      <Text>
+      <GUID>1416000544</GUID>
+      <Text>A natural habitat of dense vegetation and shaded areas, providing tigers with shelter and space to roam and hunt.</Text>
+   </Text>
+   <Text>
+      <GUID>1416000546</GUID>
+      <Text>Peacock Habitat</Text>
+   </Text>
+      <Text>
+      <GUID>1416000547</GUID>
+      <Text>A natural habitat with lush vegetation and open spaces, providing peafowl with shelter and plenty of room to roam and display their colourful plumage.</Text>
+   </Text>
+<!-- Start Defenses-->
+   <Text>
+      <GUID>1416000449</GUID>
+      <Text>Puckle Gun</Text>
+    </Text>   
+    <Text>
+      <GUID>1416000450</GUID>
+      <Text>Cannon Tower</Text>
+    </Text>
+    <Text>
+      <GUID>1416000451</GUID>
+      <Text>FLak Tower</Text>
+    </Text>
+
+<!-- Start Chain Prod-->
+   <Text>
+      <GUID>1416000069</GUID>
+      <Text>Iron Foundry</Text>
+   </Text>
+   <Text>
+      <GUID>1416000073</GUID>
+      <Text>Enamel Works</Text>
+   </Text>
+   <Text>
+      <GUID>1416000080</GUID>
+      <Text>Woodware Manufactory</Text>
+   </Text>
+   <Text>
+      <GUID>1416000084</GUID>
+      <Text>Equipment Factory</Text>
+   </Text>
+    <Text>
+      <GUID>1416000090</GUID>
+      <Text>Raney Nickel Works</Text>
+   </Text>
+   <Text>
+      <GUID>1416000088</GUID>
+      <Text>Mixing Workshop</Text>
+   </Text>
+     <Text>
+      <GUID>1416000131</GUID>
+      <Text>Laundry Machinery Works</Text>
+   </Text>
+   <Text>
+      <GUID>1416000092</GUID>
+      <Text>Precision Foundry</Text>
+   </Text>
+     <Text>
+      <GUID>1416000086</GUID>
+      <Text>Spinning Wheel Factory</Text>
+   </Text>
+    <Text>
+      <GUID>1416000151</GUID>
+      <Text>Pipe Manufactory</Text>
+   </Text>
+   <Text>
+      <GUID>1416000104</GUID>
+      <Text>Card Games Factory</Text>
+   </Text>
+   <Text>
+      <GUID>1416000125</GUID>
+      <Text>Pencil Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000157</GUID>
+      <Text>Snake skin tanner</Text>
+   </Text>
+    <Text>
+      <GUID>1416000159</GUID>
+      <Text>Bindery</Text>
+   </Text>
+   <Text>
+      <GUID>1416000161</GUID>
+      <Text>Stucco Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000119</GUID>
+      <Text>Kiln</Text>
+   </Text>
+   <Text>
+      <GUID>1416000168</GUID>
+      <Text>Mother of Pearl Cuttery</Text>
+   </Text>
+   <Text>
+      <GUID>1416000170</GUID>
+      <Text>Mother of Pearl Cuttery</Text>
+   </Text>
+    <Text>
+      <GUID>1416000175</GUID>
+      <Text>Ivory Workshop</Text>
+   </Text>
+    <Text>
+      <GUID>1416000172</GUID>
+      <Text>Ink Laboratory</Text>
+   </Text>
+   <Text>
+      <GUID>1416000177</GUID>
+      <Text>Swordsmith</Text>
+   </Text>
+   <Text>
+      <GUID>1416000116</GUID>
+      <Text>Coffee Mill Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000076</GUID>
+      <Text>Utensils Factory</Text>
+   </Text>
+   <Text>
+      <GUID>1416000197</GUID>
+      <Text>Rose Water Distillery</Text>
+   </Text>
+   <Text>
+      <GUID>1416000224</GUID>
+      <Text>Spiced Pulver Mill</Text>
+   </Text>
+   <Text>
+      <GUID>1416000238</GUID>
+      <Text>Sawmill</Text>
+   </Text>
+   <Text>
+      <GUID>1416000241</GUID>
+      <Text>Tool Workshop I</Text>
+   </Text>
+   <Text>
+      <GUID>1416000254</GUID>
+      <Text>Mud Brick Dry-House</Text>
+   </Text>
+   <Text>
+      <GUID>1416000256</GUID>
+      <Text>Bottle Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000258</GUID>
+      <Text>Ropes Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000261</GUID>
+      <Text>Cotton Mill</Text>
+   </Text>
+   <Text>
+      <GUID>1416000282</GUID>
+      <Text>Liqueur Distillery</Text>
+   </Text>
+   <Text>
+      <GUID>1416000284</GUID>
+      <Text>Weavery</Text>
+   </Text>
+    <Text>
+      <GUID>1416000286</GUID>
+      <Text>Chappal Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000288</GUID>
+      <Text>Charpai Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000309</GUID>
+      <Text>Industrial Work Clothes Weavery</Text>
+   </Text>
+   <Text>
+      <GUID>1416000311</GUID>
+      <Text>Tiger Fur Coat Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000313</GUID>
+      <Text>Snakes Shoemaker Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000316</GUID>
+      <Text>Viscose Plant</Text>
+   </Text>
+   <Text>
+      <GUID>1416000317</GUID>
+      <Text>Ebonite Plant</Text>
+   </Text>
+   <Text>
+      <GUID>1416000319</GUID>
+      <Text>Ceramics Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000322</GUID>
+      <Text>Incense Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000325</GUID>
+      <Text>Tailoring Suits Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000327</GUID>
+      <Text>Eton Jacket Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000330</GUID>
+      <Text>Saree Workshop</Text>
+   </Text>
+    <Text>
+      <GUID>1416000332</GUID>
+      <Text>Costume Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000335</GUID>
+      <Text>Chemical Plant: Chemical Compounds</Text>
+   </Text>
+   <Text>
+      <GUID>1416000339</GUID>
+      <Text>Paai Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000341</GUID>
+      <Text>Pankha Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000343</GUID>
+      <Text>Soap Factory</Text>
+   </Text>
+   <Text>
+      <GUID>1416000345</GUID>
+      <Text>Book Printing House</Text>
+   </Text>
+   <Text>
+      <GUID>1416000347</GUID>
+      <Text>Laboratory: Medicine</Text>
+   </Text>
+   <Text>
+      <GUID>1416000348</GUID>
+      <Text>Chemical Plant: Acetyl</Text>
+   </Text>
+   <Text>
+      <GUID>1416000351</GUID>
+      <Text>Laboratory: Sun Balm</Text>
+   </Text>
+   <Text>
+      <GUID>1416000112</GUID>
+      <Text>Bronze Foundry</Text>
+   </Text>
+   <Text>
+      <GUID>1416000353</GUID>
+      <Text>Stove Manufacturer</Text>
+   </Text>
+   <Text>
+      <GUID>1416000356</GUID>
+      <Text>Necklace Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000358</GUID>
+      <Text>Ivory Carving Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000360</GUID>
+      <Text>Tarazu Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000362</GUID>
+      <Text>Chess Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000364</GUID>
+      <Text>Oil Lamps Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000366</GUID>
+      <Text>Candle-Maker Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000368</GUID>
+      <Text>Stamp Signet Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000370</GUID>
+      <Text>Umbrella Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000372</GUID>
+      <Text>Tools Manufacturer II</Text>
+   </Text>
+   <Text>
+      <GUID>1416000375</GUID>
+      <Text>Piano Manufactory</Text>
+   </Text>
+   <Text>
+      <GUID>1416000377</GUID>
+      <Text>Lens Grindery</Text>
+   </Text>
+   <Text>
+      <GUID>1416000379</GUID>
+      <Text>Optician</Text>
+   </Text>
+   <Text>
+      <GUID>1416000397</GUID>
+      <Text>Arrack Distillery</Text>
+   </Text>
+   <Text>
+      <GUID>1416000402</GUID>
+      <Text>Assembly Line: Calculating Machines</Text>
+   </Text>
+   <Text>
+      <GUID>1416000404</GUID>
+      <Text>Assembly Line: Mechanical Amusements</Text>
+   </Text>
+   <Text>
+      <GUID>1416000406</GUID>
+      <Text>Telescope Workshop</Text>
+   </Text>
+   <Text>
+      <GUID>1416000409</GUID>
+      <Text>Fermentation Laboratory</Text>
+   </Text>
+   <Text>
+      <GUID>1416000411</GUID>
+      <Text>Masala Chai House</Text>
+   </Text>
+   <Text>
+      <GUID>1416000413</GUID>
+      <Text>Biryani Kitchen</Text>
+   </Text>
+   <Text>
+      <GUID>1416000415</GUID>
+      <Text>Idlis Kitchen</Text>
+   </Text>
+   <Text>
+      <GUID>1416000417</GUID>
+      <Text>Laddoo Kitchen</Text>
+   </Text>
+   <Text>
+      <GUID>1416000419</GUID>
+      <Text>Pongal Kitchen</Text>
+   </Text>
+   <Text>
+      <GUID>1416000421</GUID>
+      <Text>Coal Power Plant</Text>
+   </Text>
+<!-- START Tabs/menu-->
+   <Text>
+      <GUID>1416000032</GUID>
+      <Text>Pioneers</Text>
+   </Text>
+   <Text>
+      <GUID>1416000515</GUID>
+      <Text>Uzhavar</Text>
+   </Text>
+   <Text>
+      <GUID>1416000516</GUID>
+      <Text>Servants</Text>
+   </Text>
+   <Text>
+      <GUID>1416000517</GUID>
+      <Text>Kaivinainar</Text>
+   </Text>
+   <Text>
+      <GUID>1416000518</GUID>
+      <Text>Thinkers</Text>
+   </Text>
+   <Text>
+      <GUID>1416000520</GUID>
+      <Text>Councillors</Text>
+   </Text>
+   <Text>
+      <GUID>1416000521</GUID>
+      <Text>Euro Councillors</Text>
+   </Text>
+   <Text>
+      <GUID>1416000133</GUID>
+      <Text>Liyandra Orchards</Text>
+   </Text>
+   <Text>
+      <GUID>1416000103</GUID>
+      <Text>Liyandra Chemical Plants</Text>
+   </Text>
+   <Text>
+      <GUID>1416000196</GUID>
+      <Text>New Embesan extractivist Industry</Text>
+   </Text>
+   <Text>
+      <GUID>1416000445</GUID>
+      <Text>Airship Platform</Text>
+   </Text>
+   <Text>
+      <GUID>1416000510</GUID>
+      <Text>Liyandra Farms</Text>
+   </Text>
+   <Text>
+      <GUID>1416000511</GUID>
+      <Text>Liyandra Mines</Text>
+   </Text>
+   <Text>
+      <GUID>1416000512</GUID>
+      <Text>Cabins and Forests</Text>
+   </Text>
+   <Text>
+      <GUID>1416000513</GUID>
+      <Text>City I</Text>
+   </Text>
+   <Text>
+      <GUID>1416000519</GUID>
+      <Text>City II</Text>
+   </Text>
+   <Text>
+      <GUID>1416000514</GUID>
+      <Text>Harbor</Text>
+   </Text>
+   <Text>
+      <GUID>1416000528</GUID>
+      <Text>Nature Reserve</Text>
+   </Text>
+   <Text>
+      <GUID>11144</GUID>
+   </Text>
+   <Text>
+      <GUID>1416000569</GUID>
+      <Text>Tourist</Text>
+   </Text>
+
+<!-- Start Buffs-->
+   <Text>
+      <GUID>1416000065</GUID>
+      <Text>Financial Center</Text>
+   </Text>
+   <Text>
+      <GUID>1416000065</GUID>
+      <Text>The Financial Center affects the quality of life of your citizens</Text>
+    </Text>
+    <Text>
+      <GUID>1416000180</GUID>
+      <Text>Valet Service</Text>
+   </Text>
+   <Text>
+      <GUID>1416000181</GUID>
+      <Text>Highly educated staff providing assistance to your upper classes.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000190</GUID>
+      <Text>Pharmacy</Text>
+   </Text>
+   <Text>
+      <GUID>1416000457</GUID>
+      <Text>The proximity of a pharmacy improves the quality of life and health of your citizens.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000245</GUID>
+      <Text>Water supply</Text>
+    </Text>
+    <Text>
+      <GUID>1416000246</GUID>
+      <Text>Access to clean water improves sanitary conditions for the population, increases happiness, and reduces the risks of fires and diseases.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000382</GUID>
+      <Text>Salt Recovery</Text>
+    </Text>
+    <Text>
+      <GUID>1416000383</GUID>
+      <Text>The desalination process allows valuable salt to be recovered as a by-product of water production.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000447</GUID>
+      <Text>Improved Feeding</Text>
+    </Text>
+    <Text>
+      <GUID>1416000466</GUID>
+      <Text>Expanded Wardrobe</Text>
+    </Text>
+    <Text>
+      <GUID>1416000468</GUID>
+      <Text>A wider selection of clothing and accessories reduces the need for basic garments.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000483</GUID>
+      <Text>Spiced Idliss</Text>
+    </Text>
+    <Text>
+      <GUID>1416000484</GUID>
+      <Text>Spiced idlis provide nourishing and filling meals, reducing the population's food consumption.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000488</GUID>
+      <Text>Rice with Mango</Text>
+    </Text>
+    <Text>
+      <GUID>1416000489</GUID>
+      <Text>Rice with mango provides a satisfying and nutritious meal, reducing the population's food consumption.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000493</GUID>
+      <Text>Clam Kuzhambu</Text>
+    </Text>
+    <Text>
+      <GUID>1416000494</GUID>
+      <Text>Nutritious clam curry provides a satisfying meal, reducing the population's food consumption.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000498</GUID>
+      <Text>Aattiraichchi Kuzhambu</Text>
+    </Text>
+    <Text>
+      <GUID>1416000499</GUID>
+      <Text>A rich and nourishing meat curry provides a filling meal, reducing the population's food consumption.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000529</GUID>
+      <Text>Expands the Nature Reserve</Text>
+    </Text>
+    <Text>
+      <GUID>1416000530</GUID>
+      <Text>Expands the Nature Reserve</Text>
+    </Text>
+    <Text>
+      <GUID>1416000531</GUID>
+      <Text>Expands the Nature Reserve</Text>
+    </Text>
+    <Text>
+      <GUID>1416000532</GUID>
+      <Text>Expands the Nature Reserve</Text>
+    </Text>
+    <Text>
+      <GUID>1416000533</GUID>
+      <Text>Expands the Nature Reserve</Text>
+    </Text>
+    <Text>
+      <GUID>1416000534</GUID>
+      <Text>Expands the Nature Reserve</Text>
+    </Text>
+    <Text>
+      <GUID>1416000551</GUID>
+      <Text>Depletion of Mineral Deposits</Text>
+    </Text>
+    <Text>
+      <GUID>1416000552</GUID>
+      <Text>Closely spaced mining wells compete for the same underground mineral deposits, reducing their overall productivity.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000561</GUID>
+      <Text>Memorable Souvenirs</Text>
+    </Text>
+    <Text>
+      <GUID>1416000562</GUID>
+      <Text>Unique keepsakes and local crafts create lasting memories, making every visit to Liyandra more rewarding.</Text>
+    </Text>
+
+<!-- START Customs pools-->
+    <Text>
+      <GUID>1416000050</GUID>
+      <Text>Pioneers Consumer Goods</Text>
+    </Text>
+    <Text>
+      <GUID>1416000051</GUID>
+      <Text>Pioneers Unlock Goods</Text>
+    </Text>
+
+     <Text>
+      <GUID>1416000296</GUID>
+      <Text>Thinkers Consumer Goods</Text>
+    </Text>
+    <Text>
+      <GUID>1416000297</GUID>
+      <Text>Thinkers Unlock Goods</Text>
+    </Text>
+
+    <Text>
+      <GUID>1416000063</GUID>
+      <Text>Servants Consumer Goods</Text>
+    </Text>
+    <Text>
+      <GUID>1416000064</GUID>
+      <Text>Servants Unlock Goods</Text>
+    </Text>
+
+    <Text>
+      <GUID>1416000208</GUID>
+      <Text>Uzhavar Consumer Goods</Text>
+    </Text>
+    <Text>
+      <GUID>1416000209</GUID>
+      <Text>Uzhavar Unlock Good</Text>
+    </Text>
+
+    <Text>
+      <GUID>1416000233</GUID>
+      <Text>Kaivinainar Consumer Goods</Text>
+    </Text>
+    <Text>
+      <GUID>1416000234</GUID>
+      <Text>Kaivinainar Unlock Good</Text>
+    </Text>
+
+    <Text>
+      <GUID>1416000391</GUID>
+      <Text>Councillors Consumer Goods</Text>
+    </Text>
+    <Text>
+      <GUID>1416000392</GUID>
+      <Text>Councillors Unlock Good</Text>
+    </Text>
+
+    <Text>
+      <GUID>1416000500</GUID>
+      <Text>All Liyandra’s residences</Text>
+    </Text>
+    <Text>
+      <GUID>1416000501</GUID>
+      <Text>All Liyandra’s indigenous residences</Text>
+    </Text>
+    <Text>
+      <GUID>1416000502</GUID>
+      <Text>All Liyandra’s European residences</Text>
+    </Text>
+    <Text>
+      <GUID>1416000503</GUID>
+      <Text>All Liyandra’s services</Text>
+    </Text>   
+    <Text>
+      <GUID>1416000504</GUID>
+      <Text>All Liyandra’s Plantations/Crops</Text>
+    </Text>  
+    <Text>
+      <GUID>1416000505</GUID>
+      <Text>All Liyandra’s Orchards</Text>
+    </Text> 
+    <Text>
+      <GUID>1416000136</GUID>
+      <Text>All Servant Industry</Text>
+    </Text> 
+    <Text>
+      <GUID>1416000506</GUID>
+      <Text>All Uzhavar Industry</Text>
+    </Text> 
+    <Text>
+      <GUID>1416000507</GUID>
+      <Text>All Kaivinainar Industry</Text>
+    </Text> 
+    <Text>
+      <GUID>1416000508</GUID>
+      <Text>All Pioneers' Industry</Text>
+    </Text> 
+    <Text>
+      <GUID>1416000509</GUID>
+      <Text>All Thinkers' Industry</Text>
+    </Text> 
+    <Text>
+      <GUID>1416000608</GUID>
+      <Text>All Liyandra's Textile Industry</Text>
+    </Text> 
+    
+<!-- START Tiers-->
+    <Text>
+      <GUID>1416000055</GUID>
+      <Text>Servants</Text>
+    </Text>
+    <Text>
+      <GUID>1416000056</GUID>
+      <Text>Servants Workforce</Text>
+    </Text>
+    <Text>
+      <GUID>1416000057</GUID>
+      <Text>Servants None</Text>
+    </Text>
+    <Text>
+      <GUID>1416000058</GUID>
+      <Text>Servants Unhappy</Text>
+    </Text>
+    <Text>
+      <GUID>1416000059</GUID>
+      <Text>Servants Content</Text>
+    </Text>
+    <Text>
+      <GUID>1416000060</GUID>
+      <Text>Servants Happy</Text>
+    </Text>
+    <Text>
+      <GUID>1416000061</GUID>
+      <Text>Servants Perfect</Text>
+    </Text>
+    <Text>
+      <GUID>1416000062</GUID>
+      <Text>Servant House</Text>
+    </Text>
+
+    <Text>
+      <GUID>1416000210</GUID>
+      <Text>Uzhavar</Text>
+    </Text>
+    <Text>
+      <GUID>1416000201</GUID>
+      <Text>Uzhavar Workforce</Text>
+    </Text>
+    <Text>
+      <GUID>1416000202</GUID>
+      <Text>Uzhavar None</Text>
+    </Text>
+    <Text>
+      <GUID>1416000203</GUID>
+      <Text>Uzhavar Unhappy</Text>
+    </Text>
+    <Text>
+      <GUID>1416000204</GUID>
+      <Text>Uzhavar Content</Text>
+    </Text>
+    <Text>
+      <GUID>1416000205</GUID>
+      <Text>Uzhavar Happy</Text>
+    </Text>
+    <Text>
+      <GUID>1416000206</GUID>
+      <Text>Uzhavar Perfect</Text>
+    </Text>
+    <Text>
+      <GUID>1416000207</GUID>
+      <Text>Uzhavar House</Text>
+    </Text>
+
+    <Text>
+      <GUID>1416000235</GUID>
+      <Text>Kaivinainar</Text>
+    </Text>
+    <Text>
+      <GUID>1416000227</GUID>
+      <Text>Kaivinainar Workforce</Text>
+    </Text>
+    <Text>
+      <GUID>1416000228</GUID>
+      <Text>Kaivinainar None</Text>
+    </Text>
+    <Text>
+      <GUID>1416000229</GUID>
+      <Text>Kaivinainar Unhappy</Text>
+    </Text>
+    <Text>
+      <GUID>1416000230</GUID>
+      <Text>Kaivinainar Content</Text>
+    </Text>
+    <Text>
+      <GUID>1416000231</GUID>
+      <Text>Kaivinainar Happy</Text>
+    </Text>
+    <Text>
+      <GUID>1416000232</GUID>
+      <Text>Kaivinainar Perfect</Text>
+    </Text>
+     <Text>
+      <GUID>1416000211</GUID>
+      <Text>Kaivinainar Residence</Text>
+    </Text>
+
+    <Text>
+      <GUID>1416000138</GUID>
+      <Text>Pioneer</Text>
+    </Text>
+    <Text>
+      <GUID>1416000145</GUID>
+      <Text>Pioneer Workforce</Text>
+    </Text>
+    <Text>
+      <GUID>1416000139</GUID>
+      <Text>Pioneer None</Text>
+    </Text>
+    <Text>
+      <GUID>1416000140</GUID>
+      <Text>Pioneer Unhappy</Text>
+    </Text>
+    <Text>
+      <GUID>1416000141</GUID>
+      <Text>Pioneer Content</Text>
+    </Text>
+    <Text>
+      <GUID>1416000142</GUID>
+      <Text>Pioneer Happy</Text>
+    </Text>
+    <Text>
+      <GUID>1416000143</GUID>
+      <Text>Pioneer Perfect</Text>
+    </Text>
+    <Text>
+      <GUID>1416000144</GUID>
+      <Text>Pioneer House</Text>
+    </Text>
+    <Text>
+      <GUID>1416000212</GUID>
+      <Text>Pioneer House II</Text>
+    </Text>
+
+    <Text>
+      <GUID>1416000298</GUID>
+      <Text>Thinkers</Text>
+    </Text>
+    <Text>
+      <GUID>1416000299</GUID>
+      <Text>Thinkers Workforce</Text>
+    </Text>
+    <Text>
+      <GUID>1416000290</GUID>
+      <Text>Thinkers None</Text>
+    </Text>
+    <Text>
+      <GUID>1416000291</GUID>
+      <Text>Thinkers Unhappy</Text>
+    </Text>
+    <Text>
+      <GUID>1416000292</GUID>
+      <Text>Thinkers Content</Text>
+    </Text>
+    <Text>
+      <GUID>1416000293</GUID>
+      <Text>Thinkers Happy</Text>
+    </Text>
+    <Text>
+      <GUID>1416000294</GUID>
+      <Text>Thinkers Perfect</Text>
+    </Text>
+     <Text>
+      <GUID>1416000295</GUID>
+      <Text>Thinkers Residence</Text>
+    </Text>
+
+   <Text>
+      <GUID>1416000393</GUID>
+      <Text>Councillors</Text>
+    </Text>
+    <Text>
+      <GUID>1416000384</GUID>
+      <Text>Councillors Workforce</Text>
+    </Text>
+    <Text>
+      <GUID>1416000385</GUID>
+      <Text>Councillors None</Text>
+    </Text>
+    <Text>
+      <GUID>1416000386</GUID>
+      <Text>Councillors Unhappy</Text>
+    </Text>
+    <Text>
+      <GUID>1416000387</GUID>
+      <Text>Councillors Content</Text>
+    </Text>
+    <Text>
+      <GUID>1416000388</GUID>
+      <Text>Councillors Happy</Text>
+    </Text>
+    <Text>
+      <GUID>1416000389</GUID>
+      <Text>Councillors Perfect</Text>
+    </Text>
+     <Text>
+      <GUID>1416000390</GUID>
+      <Text>Councillors Residence</Text>
+    </Text>
+    <Text>
+      <GUID>1416000394</GUID>
+      <Text>Councillors Manor</Text>
+    </Text>
+
+    <Text>
+      <GUID>1416000603</GUID>
+      <Text>Population: Liyandra</Text>
+    </Text>
+<!-- START Fertilities-->
+    <Text>
+      <GUID>1416000557</GUID>
+      <Text>Rice Fertility</Text>
+    </Text>
+<!-- START expeditions-->
+    <Text>
+      <GUID>1416000570</GUID>
+      <Text>Venture To Liyandra</Text>
+    </Text>
+    <Text>
+      <GUID>1416000571</GUID>
+      <Text>Unlock Liyandra</Text>
+    </Text>
+    <Text>
+      <GUID>1416000572</GUID>
+      <Text>Venture To Liyandra</Text>
+    </Text>
+    <Text>
+      <GUID>1416000573</GUID>
+      <Text>Rumours speak of a distant land beyond the known seas, rich in untamed nature and forgotten wonders. Gather your finest crew, brave the uncharted waters and embark on a grand expedition to Liyandra.</Text>
+    </Text>
+<!-- START Specialist-->
+    <Text>
+      <GUID>1416000604</GUID>
+      <Text>Isabella Duarte, a Tanner by Trade</Text>
+    </Text>
+    <Text>
+      <GUID>1416000605</GUID>
+      <Text>Of Portuguese origin, Isabella is a highly respected figure in the art of leather tanning. Renowned for her exceptional mastery of the craft, she has perfected techniques that produce leather of outstanding quality. Her expertise and skill are admired by tanners throughout Europe. Her work is distinguished by its flexibility, durability, and impeccable finish.</Text>
+    </Text>
+   <Text>
+      <GUID>1416000606</GUID>
+      <Text>Thomas Weaver, The Worker’s Tailor</Text>
+    </Text>
+    <Text>
+      <GUID>1416000607</GUID>
+      <Text>Thomas is renowned for his exceptional skill in the art of tailoring workwear. Through years of experience, he has perfected the craft of producing sturdy garments built to endure the rigours of a working man's life. His expertise is held in high regard among craftsmen and textile merchants alike. His garments are prized for their durability, practicality and fine workmanship.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000609</GUID>
+      <Text>Textile Calender</Text>
+    </Text>
+    <Text>
+      <GUID>1416000610</GUID>
+      <Text>A specialised textile machine that uses heated rollers to smooth fabrics and refine their finish. Its precise pressure and polished rollers give textiles a uniform surface, a refined appearance and improved quality.</Text>
+    </Text>  
+    <Text>
+      <GUID>1888999171</GUID>
+      <Text>Seán O'Donoghue, Cheap Soaps for the People </Text>
+    </Text>
+    <Text>
+      <GUID>1888999172</GUID>
+      <Text>Seán has earned a reputation for producing affordable soaps from animal fat, clay or coal and reclaimed soap scraps. In his modest Dublin workshop, he turns humble materials into practical products for everyday use. His soaps offer workers and farmers an economical means of maintaining proper hygiene, even in difficult times.</Text>
+    </Text>   
+    <Text>
+      <GUID>1888999237</GUID>
+      <Text>Trickster Tour Guide</Text>
+    </Text>
+    <Text>
+      <GUID>1888999238</GUID>
+      <Text>A cunning master of deception, he charms travellers with grand tales and dubious claims of authentic souvenirs. His silver tongue and irresistible charm make even the most discerning visitors part with their money. By the time they discover the truth, he is already long gone.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000611</GUID>
+      <Text>White Cat Absinth</Text>
+    </Text>
+    <Text>
+      <GUID>1416000612</GUID>
+      <Text>An exquisite imported absinthe, prized for its distinctive flavour and refined character. Its potent spirit and luxurious reputation make it a favourite among Liyandra's discerning residents. A single glass is enough to satisfy even the most demanding tastes, reducing the need for other spirits.</Text>
+    </Text>
+   <Text>
+      <GUID>1416000613</GUID>
+      <Text>Ultra-miraculous Fortifying Pills</Text>
+    </Text>
+    <Text>
+      <GUID>1416000614</GUID>
+      <Text>Tired of endless medicines, bitter herbs and expensive treatments? Try our Ultra-Miraculous Fortifying Pills! Just a few doses will restore your strength, renew your vitality and banish every ailment known to mankind! Buy a bottle today and discover the miracle everyone's talking about! Satisfaction guaranteed!</Text>
+    </Text>
+    <Text>
+      <GUID>1416000615</GUID>
+      <Text>Ultra-miraculous Fortifying Pills</Text>
+    </Text>
+    <Text>
+      <GUID>1416000616</GUID>
+      <Text>Why waste precious time on tedious calculations when the Excelsior Genius can do the thinking for you? This extraordinary calculating machine promises unmatched precision, effortless results and a brighter future for every business! Invest in genius today and leave the hard work to the machine!</Text>
+    </Text>
+    <Text>
+      <GUID>1416000617</GUID>
+      <Text>The Liyandran Settlement Charter</Text>
+    </Text>
+    <Text>
+      <GUID>1416000618</GUID>
+      <Text>A royal proclamation recognising the prosperity of Liyandra's European settlements. By granting New communities greater autonomy and favourable conditions, the Crown encourages the growth of their households and the flourishing villages.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000619</GUID>
+      <Text>Keeper of the Village</Text>
+    </Text>
+    <Text>
+      <GUID>1416000620</GUID>
+      <Text>Entrusted with the welfare of local settlements, he oversees the needs and development of Liyandra's native villages. His knowledge of traditional customs and community life helps households flourish and brings prosperity to the region.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000621</GUID>
+      <Text>The Municipal Commissioner</Text>
+    </Text>
+    <Text>
+      <GUID>1416000622</GUID>
+      <Text>Responsible for overseeing public services throughout Liyandra, he ensures that essential facilities operate smoothly and efficiently. His careful administration keeps expenses under control while maintaining the standards expected by the region's growing settlements.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000623</GUID>
+      <Text>Arjun Perumal, The Skilled Hand</Text>
+    </Text>
+    <Text>
+      <GUID>1416000624</GUID>
+      <Text>With generations of practical knowledge behind him, he oversees the work of Liyandra's rural producers. His understanding of local products, materials and traditional techniques ensures that every workshop and plantation makes the most of its resources.</Text>
+    </Text>
+   <Text>
+      <GUID>1416000625</GUID>
+      <Text>The Artisan Guild Charter</Text>
+    </Text>
+    <Text>
+      <GUID>1416000626</GUID>
+      <Text>An official charter recognising the skills and traditions of Liyandra's artisan guilds. By granting workshops greater privileges and encouraging the exchange of knowledge, it promotes craftsmanship and strengthens the region's industries.</Text>
+    </Text>
+   <Text>
+      <GUID>1416000627</GUID>
+      <Text>Edmund Harrington, The Colonial Contractor</Text>
+    </Text>
+    <Text>
+      <GUID>1416000628</GUID>
+      <Text>Edmund has earned a reputation for organising the industries of Liyandra's growing settlements. From humble workshops to essential production facilities, his practical experience and careful planning help establish reliable supply chains and keep the colony's industries running smoothly.</Text>
+    </Text>
+       <Text>
+      <GUID>1416000629</GUID>
+      <Text>Arthur Whitmore, The Industrial Innovator</Text>
+    </Text>
+    <Text>
+      <GUID>1416000630</GUID>
+      <Text>Arthur is celebrated for his ingenious approach to industrial production. His inventive designs and technical knowledge have helped modernise workshops across Liyandra, introducing more efficient methods and improving the output of its growing industries.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000631</GUID>
+      <Text>Frederick Ashcombe, The Works Supervisor</Text>
+    </Text>
+    <Text>
+      <GUID>1416000632</GUID>
+      <Text>Ashcombe has spent years overseeing workshops and coordinating the labour of skilled craftsmen. His disciplined approach to production, careful supervision and practical experience help maintain order and efficiency throughout Liyandra's industries.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000633</GUID>
+      <Text>Meera Devi, The Keeper of Seeds</Text>
+    </Text>
+    <Text>
+      <GUID>1416000634</GUID>
+      <Text>Meera is widely respected for her extensive knowledge of Liyandra's crops and traditional farming practices. Her experience allows her to recognise the needs of each plant and make the most of the region's fertile lands. Her wisdom has helped generations of local growers improve their harvests.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000635</GUID>
+      <Text>Anaya Raman, The Forest Warden</Text>
+    </Text>
+    <Text>
+      <GUID>1416000636</GUID>
+      <Text>Anaya Raman is renowned for her knowledge of Liyandra's fruit trees and traditional orchard cultivation. Her understanding of local varieties, seasonal cycles and careful growing practices helps orchard keepers improve their harvests and make the most of the region's fertile lands.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000637</GUID>
+      <Text>Sir Alistair Blackthorne, Commander of the Liyandra</Text>
+    </Text>
+    <Text>
+      <GUID>1416000638</GUID>
+      <Text>The Captain Alistair Blackthorne is remembered for commanding the legendary Liyandra on its daring voyage beyond the known seas. Driven by an unyielding spirit of discovery, he led his crew through uncharted waters and brought a distant land to the attention of the Crown. His name and legacy will forever be intertwined with the discovery of Liyandra.</Text>
+    </Text>
+    <Text>
+      <GUID>1416000163</GUID>
+      <Text>Clams</Text>
+    </Text>
+    <Text>
+      <GUID>1416000649</GUID>
+      <Text>Basketry Workshop</Text>
+    </Text>
+    <Text>
+      <GUID>1416000650</GUID>
+      <Text>Basketry Workshop</Text>
+    </Text>
+    <Text>
+      <GUID>1416000097</GUID>
+      <Text>Mechanical Merriment</Text>
+    </Text>
+  </ModOp>
+</ModOps>
